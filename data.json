@@ -3,1197 +3,1197 @@
     "AAJ": {
       "code": "AAJ",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.113323,
+      "price": 0.11308,
       "returns": {
-        "1a": 0.86,
-        "6a": 8.08,
-        "1y": 25.15,
-        "3y": 146.43,
-        "5y": 511.63
+        "1a": 0.65,
+        "6a": 8.19,
+        "1y": 25.51,
+        "3y": 145.9,
+        "5y": 508.97
       }
     },
     "ABE": {
       "code": "ABE",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş.S&P 500 YABANCI BYF FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.43852,
+      "price": 0.437381,
       "returns": {
-        "1a": 2.73,
-        "6a": 2.14,
-        "1y": 21.94,
-        "3y": 149.18,
-        "5y": 354.19
+        "1a": 2.46,
+        "6a": 3.35,
+        "1y": 20.34,
+        "3y": 148.53,
+        "5y": 342.93
       }
     },
     "ACV": {
       "code": "ACV",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.109802,
+      "price": 0.109925,
       "returns": {
-        "1a": 2.96,
-        "6a": 20.5,
-        "1y": 45.41,
-        "3y": 244.67,
-        "5y": 462.28
+        "1a": 3.08,
+        "6a": 20.51,
+        "1y": 45.42,
+        "3y": 245.06,
+        "5y": 462.51
       }
     },
     "AE1": {
       "code": "AE1",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. BİRİNCİ PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.466985,
+      "price": 0.467481,
       "returns": {
-        "1a": 2.54,
-        "6a": 19.97,
-        "1y": 45.1,
-        "3y": 260.56,
-        "5y": 453.93
+        "1a": 2.65,
+        "6a": 19.96,
+        "1y": 45.09,
+        "3y": 260.95,
+        "5y": 454.45
       }
     },
     "AE2": {
       "code": "AE2",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.388861,
+      "price": 0.388903,
       "returns": {
-        "1a": 0.86,
-        "6a": 11.73,
-        "1y": 25.53,
-        "3y": 144.37,
-        "5y": 397.56
+        "1a": 0.87,
+        "6a": 11.97,
+        "1y": 25.32,
+        "3y": 144.39,
+        "5y": 395.86
       }
     },
     "AE3": {
       "code": "AE3",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.931925,
+      "price": 0.925663,
       "returns": {
-        "1a": 1.85,
-        "6a": -4.77,
-        "1y": 16.52,
-        "3y": 124.85,
-        "5y": 691.83
+        "1a": 1.17,
+        "6a": -4.26,
+        "1y": 16.65,
+        "3y": 123.34,
+        "5y": 680.25
       }
     },
     "AEA": {
       "code": "AEA",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.640056,
+      "price": 0.633364,
       "returns": {
-        "1a": 2.22,
-        "6a": -2.76,
-        "1y": -2.51,
-        "3y": 209.48,
-        "5y": 679.66
+        "1a": 1.15,
+        "6a": -1.9,
+        "1y": -5.54,
+        "3y": 206.25,
+        "5y": 668.68
       }
     },
     "AEB": {
       "code": "AEB",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. HİSSE SENEDİ GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 1.800254,
+      "price": 1.7771,
       "returns": {
-        "1a": 1.8,
-        "6a": -9.78,
-        "1y": 14.53,
-        "3y": 126.65,
-        "5y": 1111.89
+        "1a": 0.49,
+        "6a": -9.34,
+        "1y": 13.43,
+        "3y": 123.73,
+        "5y": 1087.19
       }
     },
     "AEC": {
       "code": "AEC",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. UNİLEVER BİRİNCİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.167544,
+      "price": 0.167549,
       "returns": {
         "1a": 2.66,
-        "6a": 16.37,
-        "1y": 39.37,
+        "6a": 16.42,
+        "1y": 39.23,
         "3y": 186.13,
-        "5y": 519.36
+        "5y": 515.08
       }
     },
     "AEH": {
       "code": "AEH",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.223356,
+      "price": 1.207109,
       "returns": {
-        "1a": 2.02,
-        "6a": -10.26,
-        "1y": 13.82,
-        "3y": 95.41,
-        "5y": 737.49
+        "1a": 0.67,
+        "6a": -9.95,
+        "1y": 12.8,
+        "3y": 92.81,
+        "5y": 720.05
       }
     },
     "AEI": {
       "code": "AEI",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.094098,
+      "price": 0.093634,
       "returns": {
-        "1a": -0.18,
-        "6a": -1.42,
-        "1y": 16.14,
-        "3y": 104.88,
-        "5y": 398.77
+        "1a": -0.68,
+        "6a": -0.95,
+        "1y": 15.3,
+        "3y": 103.87,
+        "5y": 392.5
       }
     },
     "AEK": {
       "code": "AEK",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.409204,
+      "price": 0.409266,
       "returns": {
-        "1a": 1.11,
-        "6a": 12.64,
-        "1y": 27.55,
-        "3y": 160.32,
-        "5y": 514.78
+        "1a": 1.12,
+        "6a": 12.87,
+        "1y": 27.28,
+        "3y": 160.36,
+        "5y": 513.26
       }
     },
     "AEN": {
       "code": "AEN",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. ÖZEL SEKTÖR BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.176044,
+      "price": 0.176222,
       "returns": {
-        "1a": 2.61,
-        "6a": 16.51,
-        "1y": 42.21,
-        "3y": 190.09,
-        "5y": 496.74
+        "1a": 2.72,
+        "6a": 16.82,
+        "1y": 42.5,
+        "3y": 190.39,
+        "5y": 496.57
       }
     },
     "AEP": {
       "code": "AEP",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. UNİLEVER İKİNCİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.35912,
+      "price": 0.357887,
       "returns": {
-        "1a": -1.54,
-        "6a": -6.63,
-        "1y": 15.54,
-        "3y": 128.5,
-        "5y": 610.68
+        "1a": -1.87,
+        "6a": -5.51,
+        "1y": 13.99,
+        "3y": 127.72,
+        "5y": 600.26
       }
     },
     "AER": {
       "code": "AER",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.13885,
+      "price": 0.138009,
       "returns": {
-        "1a": 0.48,
-        "6a": -2.38,
-        "1y": 22.15,
-        "3y": 124.49,
-        "5y": 376.64
+        "1a": -0.13,
+        "6a": -2.66,
+        "1y": 22.16,
+        "3y": 123.13,
+        "5y": 372.76
       }
     },
     "AET": {
       "code": "AET",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.098724,
+      "price": 0.098098,
       "returns": {
-        "1a": -0.78,
-        "6a": -1.89,
-        "1y": 14.34,
-        "3y": 105.76,
-        "5y": 430.4
+        "1a": -1.41,
+        "6a": -1.94,
+        "1y": 13.7,
+        "3y": 104.45,
+        "5y": 422.55
       }
     },
     "AEU": {
       "code": "AEU",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. BIST TEMETTÜ ENDEKSİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.362099,
+      "price": 0.358183,
       "returns": {
-        "1a": 2.14,
-        "6a": -10.17,
-        "1y": 18.38,
-        "3y": 112.81,
-        "5y": 611.0
+        "1a": 1.04,
+        "6a": -10.47,
+        "1y": 16.9,
+        "3y": 110.5,
+        "5y": 598.19
       }
     },
     "AEY": {
       "code": "AEY",
       "name": "VİENNALİFE EMEKLİLİK VE HAYAT A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.099763,
+      "price": 0.099196,
       "returns": {
-        "1a": -1.38,
-        "6a": 1.37,
-        "1y": 20.38,
-        "3y": 108.53,
-        "5y": 425.95
+        "1a": -1.94,
+        "6a": 1.54,
+        "1y": 19.45,
+        "3y": 107.34,
+        "5y": 419.76
       }
     },
     "AEZ": {
       "code": "AEZ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. YAPI KREDİ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.228776,
+      "price": 0.226731,
       "returns": {
-        "1a": 2.76,
-        "6a": 0.0,
-        "1y": 18.74,
-        "3y": 127.82,
-        "5y": 574.26
+        "1a": 1.84,
+        "6a": -0.44,
+        "1y": 17.17,
+        "3y": 125.79,
+        "5y": 565.86
       }
     },
     "AFH": {
       "code": "AFH",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.11636,
+      "price": 0.116045,
       "returns": {
-        "1a": -0.4,
-        "6a": 6.7,
-        "1y": 21.9,
-        "3y": 133.31,
-        "5y": 488.9
+        "1a": -0.67,
+        "6a": 6.72,
+        "1y": 21.51,
+        "3y": 132.68,
+        "5y": 485.94
       }
     },
     "AFJ": {
       "code": "AFJ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.11689,
+      "price": 0.116872,
       "returns": {
-        "1a": 2.05,
-        "6a": 13.53,
-        "1y": 37.95,
-        "3y": 222.97,
-        "5y": 536.76
+        "1a": 2.04,
+        "6a": 13.67,
+        "1y": 37.71,
+        "3y": 222.92,
+        "5y": 536.35
       }
     },
     "AFP": {
       "code": "AFP",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.10493,
+      "price": 0.104801,
       "returns": {
-        "1a": 1.01,
+        "1a": 0.89,
         "6a": 9.17,
-        "1y": 29.27,
-        "3y": 132.58,
-        "5y": 421.94
+        "1y": 29.47,
+        "3y": 132.29,
+        "5y": 420.41
       }
     },
     "AG1": {
       "code": "AG1",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. İKİNCİ BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.455948,
+      "price": 0.456215,
       "returns": {
-        "1a": 0.86,
-        "6a": 12.69,
-        "1y": 28.47,
-        "3y": 153.74,
-        "5y": 438.34
+        "1a": 0.92,
+        "6a": 12.94,
+        "1y": 28.11,
+        "3y": 153.89,
+        "5y": 437.31
       }
     },
     "AG2": {
       "code": "AG2",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.734799,
+      "price": 0.735626,
       "returns": {
-        "1a": 0.58,
-        "6a": 9.12,
-        "1y": 21.89,
-        "3y": 130.18,
-        "5y": 436.08
+        "1a": 0.7,
+        "6a": 9.46,
+        "1y": 21.77,
+        "3y": 130.44,
+        "5y": 434.78
       }
     },
     "AG3": {
       "code": "AG3",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. HİSSE SENEDİ GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 2.062766,
+      "price": 2.034463,
       "returns": {
-        "1a": -0.66,
-        "6a": -14.47,
-        "1y": 4.53,
-        "3y": 85.12,
-        "5y": 796.26
+        "1a": -2.03,
+        "6a": -14.72,
+        "1y": 3.18,
+        "3y": 82.58,
+        "5y": 776.46
       }
     },
     "AG4": {
       "code": "AG4",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. TEMKİNLİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.61994,
+      "price": 0.619965,
       "returns": {
-        "1a": 2.2,
-        "6a": 13.57,
-        "1y": 32.6,
-        "3y": 203.95,
-        "5y": 564.28
+        "1a": 2.21,
+        "6a": 13.67,
+        "1y": 32.53,
+        "3y": 203.96,
+        "5y": 563.84
       }
     },
     "AGA": {
       "code": "AGA",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.757631,
+      "price": 0.7496,
       "returns": {
-        "1a": 1.7,
-        "6a": -4.98,
-        "1y": -2.19,
-        "3y": 252.85,
-        "5y": 779.31
+        "1a": 0.63,
+        "6a": -4.25,
+        "1y": -5.44,
+        "3y": 249.11,
+        "5y": 766.67
       }
     },
     "AGB": {
       "code": "AGB",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. BÜYÜME KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.277617,
+      "price": 0.276899,
       "returns": {
-        "1a": 1.91,
-        "6a": 2.87,
-        "1y": 28.83,
-        "3y": 110.59,
-        "5y": 576.95
+        "1a": 1.64,
+        "6a": 3.14,
+        "1y": 28.65,
+        "3y": 110.04,
+        "5y": 573.33
       }
     },
     "AGD": {
       "code": "AGD",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.140196,
+      "price": 0.139657,
       "returns": {
-        "1a": 0.1,
-        "6a": 6.62,
-        "1y": 33.49,
-        "3y": 136.77,
-        "5y": 398.65
+        "1a": -0.29,
+        "6a": 6.12,
+        "1y": 32.83,
+        "3y": 135.86,
+        "5y": 396.15
       }
     },
     "AGE": {
       "code": "AGE",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.182728,
+      "price": 0.182018,
       "returns": {
-        "1a": 0.13,
-        "6a": 0.89,
-        "1y": 21.9,
-        "3y": 122.98,
-        "5y": 427.86
+        "1a": -0.26,
+        "6a": 0.75,
+        "1y": 21.65,
+        "3y": 122.11,
+        "5y": 424.83
       }
     },
     "AGG": {
       "code": "AGG",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. KATILIM DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.204501,
+      "price": 0.203831,
       "returns": {
-        "1a": 0.38,
-        "6a": -1.56,
-        "1y": 26.82,
-        "3y": 128.23,
-        "5y": 475.01
+        "1a": 0.05,
+        "6a": -1.25,
+        "1y": 26.47,
+        "3y": 127.48,
+        "5y": 472.37
       }
     },
     "AGH": {
       "code": "AGH",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.639605,
+      "price": 0.628357,
       "returns": {
-        "1a": -4.38,
-        "6a": -24.09,
-        "1y": -1.99,
-        "3y": 72.07,
-        "5y": 560.94
+        "1a": -6.06,
+        "6a": -24.75,
+        "1y": -3.43,
+        "3y": 69.05,
+        "5y": 544.79
       }
     },
     "AGM": {
       "code": "AGM",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. MUHAFAZAKAR KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.206778,
+      "price": 0.20731,
       "returns": {
-        "1a": 2.51,
-        "6a": 16.47,
-        "1y": 38.93,
-        "3y": 185.49,
-        "5y": 505.89
+        "1a": 2.77,
+        "6a": 16.7,
+        "1y": 39.17,
+        "3y": 186.22,
+        "5y": 506.79
       }
     },
     "AGT": {
       "code": "AGT",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.116909,
+      "price": 0.116781,
       "returns": {
-        "1a": 3.02,
-        "6a": 7.55,
-        "1y": 36.01,
-        "3y": 133.14,
-        "5y": 339.34
+        "1a": 2.91,
+        "6a": 7.74,
+        "1y": 36.3,
+        "3y": 132.88,
+        "5y": 338.15
       }
     },
     "AH1": {
       "code": "AH1",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. İKİNCİ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.395147,
+      "price": 0.395344,
       "returns": {
-        "1a": 0.64,
-        "6a": 12.0,
-        "1y": 24.98,
-        "3y": 138.31,
-        "5y": 375.23
+        "1a": 0.69,
+        "6a": 12.27,
+        "1y": 24.7,
+        "3y": 138.43,
+        "5y": 374.68
       }
     },
     "AH2": {
       "code": "AH2",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.462571,
+      "price": 0.46303,
       "returns": {
-        "1a": 2.52,
-        "6a": 19.9,
-        "1y": 45.13,
-        "3y": 261.61,
-        "5y": 456.6
+        "1a": 2.62,
+        "6a": 19.89,
+        "1y": 45.09,
+        "3y": 261.97,
+        "5y": 457.12
       }
     },
     "AH3": {
       "code": "AH3",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BİRİNCİ KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 1.0789,
+      "price": 1.079713,
       "returns": {
-        "1a": 1.69,
-        "6a": 8.38,
-        "1y": 21.43,
-        "3y": 114.3,
-        "5y": 422.75
+        "1a": 1.77,
+        "6a": 8.7,
+        "1y": 21.16,
+        "3y": 114.46,
+        "5y": 421.74
       }
     },
     "AH4": {
       "code": "AH4",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. İKİNCİ KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.719046,
+      "price": 0.71994,
       "returns": {
-        "1a": -1.58,
-        "6a": 1.89,
-        "1y": 11.77,
-        "3y": 100.29,
-        "5y": 355.0
+        "1a": -1.45,
+        "6a": 2.52,
+        "1y": 11.45,
+        "3y": 100.54,
+        "5y": 353.65
       }
     },
     "AH5": {
       "code": "AH5",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 2.329223,
+      "price": 2.287782,
       "returns": {
-        "1a": -3.57,
-        "6a": -22.63,
-        "1y": -9.12,
-        "3y": 69.85,
-        "5y": 789.85
+        "1a": -5.29,
+        "6a": -22.83,
+        "1y": -10.23,
+        "3y": 66.82,
+        "5y": 764.3
       }
     },
     "AH6": {
       "code": "AH6",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BİRİNCİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 1.22513,
+      "price": 1.222944,
       "returns": {
-        "1a": 1.95,
-        "6a": 1.99,
-        "1y": 20.57,
-        "3y": 129.07,
-        "5y": 504.05
+        "1a": 1.77,
+        "6a": 2.97,
+        "1y": 19.6,
+        "3y": 128.66,
+        "5y": 498.69
       }
     },
     "AH8": {
       "code": "AH8",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.495187,
+      "price": 0.494757,
       "returns": {
-        "1a": 1.34,
-        "6a": 11.93,
-        "1y": 30.45,
-        "3y": 176.45,
-        "5y": 467.74
+        "1a": 1.25,
+        "6a": 11.91,
+        "1y": 30.38,
+        "3y": 176.21,
+        "5y": 466.9
       }
     },
     "AH9": {
       "code": "AH9",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.899085,
+      "price": 0.88402,
       "returns": {
-        "1a": -2.48,
-        "6a": -11.99,
-        "1y": 1.43,
-        "3y": 99.51,
-        "5y": 612.89
+        "1a": -4.12,
+        "6a": -12.61,
+        "1y": 0.11,
+        "3y": 96.17,
+        "5y": 598.02
       }
     },
     "AHB": {
       "code": "AHB",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. İKİNCİ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.166973,
+      "price": 1.15095,
       "returns": {
-        "1a": -0.8,
-        "6a": -14.81,
-        "1y": 3.43,
-        "3y": 78.96,
-        "5y": 747.3
+        "1a": -2.16,
+        "6a": -15.05,
+        "1y": 2.1,
+        "3y": 76.5,
+        "5y": 728.59
       }
     },
     "AHC": {
       "code": "AHC",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. ÖZEL SEKTÖR BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.160932,
+      "price": 0.161098,
       "returns": {
-        "1a": 2.35,
-        "6a": 17.9,
-        "1y": 40.71,
-        "3y": 208.42,
-        "5y": 415.13
+        "1a": 2.46,
+        "6a": 17.92,
+        "1y": 40.55,
+        "3y": 208.74,
+        "5y": 415.51
       }
     },
     "AHJ": {
       "code": "AHJ",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.126843,
+      "price": 0.126977,
       "returns": {
-        "1a": 2.56,
-        "6a": 20.57,
-        "1y": 46.83,
-        "3y": 264.41,
-        "5y": 511.94
+        "1a": 2.66,
+        "6a": 20.56,
+        "1y": 46.81,
+        "3y": 264.79,
+        "5y": 512.23
       }
     },
     "AHL": {
       "code": "AHL",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.402755,
+      "price": 0.396196,
       "returns": {
-        "1a": -4.57,
-        "6a": -19.97,
-        "1y": -3.61,
-        "3y": 83.49,
-        "5y": 847.53
+        "1a": -6.12,
+        "6a": -20.39,
+        "1y": -4.67,
+        "3y": 80.51,
+        "5y": 823.64
       }
     },
     "AIE": {
       "code": "AIE",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS BÜYÜME KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.216681,
+      "price": 0.215455,
       "returns": {
-        "1a": 1.93,
-        "6a": 2.91,
-        "1y": 32.08,
-        "3y": 174.99,
-        "5y": 767.21
+        "1a": 1.36,
+        "6a": 3.45,
+        "1y": 31.71,
+        "3y": 173.43,
+        "5y": 758.83
       }
     },
     "AIP": {
       "code": "AIP",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.254379,
+      "price": 0.252144,
       "returns": {
-        "1a": 0.76,
-        "6a": -4.88,
-        "1y": 23.6,
-        "3y": 155.28,
-        "5y": 843.37
+        "1a": -0.13,
+        "6a": -4.54,
+        "1y": 23.07,
+        "3y": 153.03,
+        "5y": 830.18
       }
     },
     "AJA": {
       "code": "AJA",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.292387,
+      "price": 0.288303,
       "returns": {
-        "1a": -2.08,
-        "6a": -14.54,
-        "1y": 4.31,
-        "3y": 110.78,
-        "5y": 982.95
+        "1a": -3.45,
+        "6a": -14.75,
+        "1y": 3.38,
+        "3y": 107.84,
+        "5y": 957.53
       }
     },
     "AJB": {
       "code": "AJB",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.292335,
+      "price": 0.28935,
       "returns": {
-        "1a": -0.19,
-        "6a": -9.42,
-        "1y": 10.11,
-        "3y": 136.94,
-        "5y": 1011.58
+        "1a": -1.21,
+        "6a": -9.52,
+        "1y": 9.52,
+        "3y": 134.52,
+        "5y": 990.73
       }
     },
     "AJC": {
       "code": "AJC",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.215248,
+      "price": 0.213521,
       "returns": {
-        "1a": 0.16,
-        "6a": -6.01,
-        "1y": 10.89,
-        "3y": 146.72,
-        "5y": 831.37
+        "1a": -0.64,
+        "6a": -5.98,
+        "1y": 10.5,
+        "3y": 144.74,
+        "5y": 817.94
       }
     },
     "AJF": {
       "code": "AJF",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.138203,
+      "price": 0.138191,
       "returns": {
-        "1a": 2.14,
-        "6a": 15.15,
-        "1y": 36.57,
-        "3y": 238.37,
-        "5y": 615.26
+        "1a": 2.13,
+        "6a": 15.21,
+        "1y": 36.22,
+        "3y": 238.34,
+        "5y": 614.61
       }
     },
     "AJG": {
       "code": "AJG",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.28398,
+      "price": 0.280405,
       "returns": {
-        "1a": -1.14,
-        "6a": -9.69,
-        "1y": 16.21,
-        "3y": 136.67,
-        "5y": 794.17
+        "1a": -2.39,
+        "6a": -10.36,
+        "1y": 15.46,
+        "3y": 133.69,
+        "5y": 777.28
       }
     },
     "AJH": {
       "code": "AJH",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.23286,
+      "price": 0.230701,
       "returns": {
-        "1a": -0.15,
-        "6a": -5.66,
-        "1y": 17.62,
-        "3y": 144.65,
-        "5y": 728.95
+        "1a": -1.07,
+        "6a": -6.06,
+        "1y": 17.16,
+        "3y": 142.38,
+        "5y": 717.07
       }
     },
     "AJP": {
       "code": "AJP",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.171582,
+      "price": 0.170436,
       "returns": {
-        "1a": 2.35,
-        "6a": -1.75,
-        "1y": 22.18,
-        "3y": 144.3,
-        "5y": 750.59
+        "1a": 1.66,
+        "6a": -1.13,
+        "1y": 21.41,
+        "3y": 142.67,
+        "5y": 739.71
       }
     },
     "AJR": {
       "code": "AJR",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.322751,
+      "price": 0.318678,
       "returns": {
-        "1a": -2.03,
-        "6a": -17.51,
-        "1y": 0.04,
-        "3y": 113.4,
-        "5y": 1148.31
+        "1a": -3.27,
+        "6a": -17.64,
+        "1y": -1.0,
+        "3y": 110.71,
+        "5y": 1119.91
       }
     },
     "AJT": {
       "code": "AJT",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.086954,
+      "price": 0.086943,
       "returns": {
-        "1a": 1.44,
-        "6a": 12.6,
-        "1y": 34.24,
-        "3y": 200.6,
-        "5y": 477.35
+        "1a": 1.43,
+        "6a": 12.76,
+        "1y": 34.05,
+        "3y": 200.56,
+        "5y": 476.24
       }
     },
     "AJV": {
       "code": "AJV",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.141206,
+      "price": 0.140402,
       "returns": {
-        "1a": 1.5,
-        "6a": -0.98,
-        "1y": 21.42,
-        "3y": 165.22,
-        "5y": 718.73
+        "1a": 0.92,
+        "6a": -0.44,
+        "1y": 20.58,
+        "3y": 163.71,
+        "5y": 710.82
       }
     },
     "AJY": {
       "code": "AJY",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.254691,
+      "price": 0.252527,
       "returns": {
-        "1a": -0.64,
-        "6a": -4.08,
-        "1y": 25.09,
-        "3y": 174.95,
-        "5y": 783.33
+        "1a": -1.48,
+        "6a": -4.61,
+        "1y": 24.64,
+        "3y": 172.61,
+        "5y": 771.32
       }
     },
     "AJZ": {
       "code": "AJZ",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.302926,
+      "price": 0.299767,
       "returns": {
-        "1a": -0.53,
-        "6a": -9.59,
-        "1y": 14.55,
-        "3y": 142.14,
-        "5y": 879.52
+        "1a": -1.57,
+        "6a": -9.95,
+        "1y": 14.13,
+        "3y": 139.61,
+        "5y": 863.63
       }
     },
     "ALI": {
       "code": "ALI",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KOÇ İŞTİRAK ENDEKSİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.511085,
+      "price": 0.504526,
       "returns": {
-        "1a": -0.53,
-        "6a": -8.58,
-        "1y": -0.65,
-        "3y": 39.47,
-        "5y": 510.44
+        "1a": -1.81,
+        "6a": -9.02,
+        "1y": -1.42,
+        "3y": 37.68,
+        "5y": 498.27
       }
     },
     "ALJ": {
       "code": "ALJ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.237986,
+      "price": 0.235158,
       "returns": {
-        "1a": 2.6,
-        "6a": -7.55,
-        "1y": 15.52,
-        "3y": 128.29,
-        "5y": 976.23
+        "1a": 1.38,
+        "6a": -7.17,
+        "1y": 14.37,
+        "3y": 125.58,
+        "5y": 954.0
       }
     },
     "ALR": {
       "code": "ALR",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 2.187424,
+      "price": 2.171864,
       "returns": {
-        "1a": 3.48,
-        "6a": 2.08,
-        "1y": 23.23,
-        "3y": 148.61,
-        "5y": 553.66
+        "1a": 2.75,
+        "6a": 2.64,
+        "1y": 21.58,
+        "3y": 146.84,
+        "5y": 540.38
       }
     },
     "ALS": {
       "code": "ALS",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. İKİNCİ KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 1.02244,
+      "price": 1.024993,
       "returns": {
-        "1a": 1.45,
-        "6a": -0.48,
-        "1y": 15.7,
-        "3y": 116.29,
-        "5y": 587.28
+        "1a": 1.7,
+        "6a": 0.27,
+        "1y": 15.87,
+        "3y": 116.83,
+        "5y": 584.83
       }
     },
     "ALU": {
       "code": "ALU",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.29123,
+      "price": 0.287616,
       "returns": {
-        "1a": -0.45,
-        "6a": -13.12,
-        "1y": 9.7,
-        "3y": 86.87,
-        "5y": 686.0
+        "1a": -1.68,
+        "6a": -12.65,
+        "1y": 8.5,
+        "3y": 84.55,
+        "5y": 671.44
       }
     },
     "ALZ": {
       "code": "ALZ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.125764,
+      "price": 0.125894,
       "returns": {
-        "1a": 2.54,
-        "6a": 20.51,
-        "1y": 46.56,
-        "3y": 263.58,
-        "5y": 511.81
+        "1a": 2.65,
+        "6a": 20.5,
+        "1y": 46.53,
+        "3y": 263.96,
+        "5y": 512.09
       }
     },
     "AMF": {
       "code": "AMF",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.101153,
+      "price": 0.100637,
       "returns": {
-        "1a": 0.09,
-        "6a": 2.1,
-        "1y": 20.58,
-        "3y": 121.91,
-        "5y": 456.98
+        "1a": -0.42,
+        "6a": 2.19,
+        "1y": 19.79,
+        "3y": 120.78,
+        "5y": 448.07
       }
     },
     "AMG": {
       "code": "AMG",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. BİRİNCİ KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 1.236354,
+      "price": 1.237557,
       "returns": {
-        "1a": 1.2,
-        "6a": 7.89,
-        "1y": 18.84,
-        "3y": 114.5,
-        "5y": 426.59
+        "1a": 1.3,
+        "6a": 8.25,
+        "1y": 18.79,
+        "3y": 114.7,
+        "5y": 425.65
       }
     },
     "AMR": {
       "code": "AMR",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI (ABD DOLARI 0-5 YIL VADELİ) EMEKLİLİK YATIRIM FONU",
-      "price": 0.587418,
+      "price": 0.587771,
       "returns": {
-        "1a": 1.59,
-        "6a": 11.32,
-        "1y": 22.49,
-        "3y": 115.25,
-        "5y": 424.52
+        "1a": 1.66,
+        "6a": 11.47,
+        "1y": 22.37,
+        "3y": 115.38,
+        "5y": 422.99
       }
     },
     "AMY": {
       "code": "AMY",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KARMA GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 1.688708,
+      "price": 1.676906,
       "returns": {
-        "1a": 3.5,
-        "6a": 2.64,
-        "1y": 24.03,
-        "3y": 159.39,
-        "5y": 595.0
+        "1a": 2.78,
+        "6a": 3.22,
+        "1y": 22.36,
+        "3y": 157.58,
+        "5y": 580.89
       }
     },
     "AMZ": {
       "code": "AMZ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.629857,
+      "price": 0.623232,
       "returns": {
-        "1a": 2.13,
-        "6a": -4.0,
-        "1y": 0.37,
-        "3y": 199.53,
-        "5y": 655.86
+        "1a": 1.06,
+        "6a": -3.18,
+        "1y": -2.48,
+        "3y": 196.38,
+        "5y": 645.37
       }
     },
     "ANE": {
       "code": "ANE",
       "name": "VİENNALİFE EMEKLİLİK VE HAYAT A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.5987,
+      "price": 0.595336,
       "returns": {
-        "1a": -0.32,
-        "6a": -0.75,
-        "1y": 21.06,
-        "3y": 121.84,
-        "5y": 462.02
+        "1a": -0.88,
+        "6a": -0.33,
+        "1y": 20.25,
+        "3y": 120.59,
+        "5y": 456.24
       }
     },
     "ANG": {
       "code": "ANG",
       "name": "VİENNALİFE EMEKLİLİK VE HAYAT A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.337288,
+      "price": 0.336464,
       "returns": {
-        "1a": -0.68,
-        "6a": 5.83,
-        "1y": 20.75,
-        "3y": 112.65,
-        "5y": 368.15
+        "1a": -0.93,
+        "6a": 6.03,
+        "1y": 20.7,
+        "3y": 112.13,
+        "5y": 364.61
       }
     },
     "ANJ": {
       "code": "ANJ",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.159516,
+      "price": 0.158638,
       "returns": {
-        "1a": 1.99,
-        "6a": 1.29,
-        "1y": 24.16,
-        "3y": 164.95,
-        "5y": 738.41
+        "1a": 1.43,
+        "6a": 1.75,
+        "1y": 23.48,
+        "3y": 163.49,
+        "5y": 730.09
       }
     },
     "ANK": {
       "code": "ANK",
       "name": "VİENNALİFE EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.417719,
+      "price": 0.418175,
       "returns": {
-        "1a": 2.69,
+        "1a": 2.8,
         "6a": 18.44,
-        "1y": 43.66,
-        "3y": 260.45,
-        "5y": 444.99
+        "1y": 43.63,
+        "3y": 260.85,
+        "5y": 445.34
       }
     },
     "ANP": {
       "code": "ANP",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.172605,
+      "price": 0.171539,
       "returns": {
-        "1a": 2.35,
-        "6a": -1.42,
-        "1y": 23.14,
-        "3y": 143.19,
-        "5y": 739.52
+        "1a": 1.72,
+        "6a": -0.84,
+        "1y": 22.52,
+        "3y": 141.69,
+        "5y": 729.29
       }
     },
     "ANS": {
       "code": "ANS",
       "name": "VİENNALİFE EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.619068,
+      "price": 1.594444,
       "returns": {
-        "1a": -3.07,
-        "6a": -17.07,
-        "1y": 0.75,
-        "3y": 71.6,
-        "5y": 657.02
+        "1a": -4.54,
+        "6a": -17.04,
+        "1y": -0.12,
+        "3y": 68.99,
+        "5y": 637.55
       }
     },
     "AO1": {
       "code": "AO1",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.121097,
+      "price": 0.121211,
       "returns": {
-        "1a": 2.56,
-        "6a": 20.16,
-        "1y": 45.3,
-        "3y": 259.25,
-        "5y": 488.59
+        "1a": 2.65,
+        "6a": 20.14,
+        "1y": 45.26,
+        "3y": 259.59,
+        "5y": 488.89
       }
     },
     "AO2": {
       "code": "AO2",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.106606,
+      "price": 0.106715,
       "returns": {
-        "1a": 2.85,
+        "1a": 2.96,
         "6a": 20.54,
         "1y": 45.69,
-        "3y": 242.41,
-        "5y": 448.3
+        "3y": 242.76,
+        "5y": 448.61
       }
     },
     "APG": {
       "code": "APG",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. YENİLENEBİLİR ENERJİ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.264411,
+      "price": 0.263118,
       "returns": {
-        "1a": 2.73,
-        "6a": -5.94,
-        "1y": 14.26,
-        "3y": 102.07,
-        "5y": 437.77
+        "1a": 2.23,
+        "6a": -5.12,
+        "1y": 13.71,
+        "3y": 101.08,
+        "5y": 430.87
       }
     },
     "ATE": {
       "code": "ATE",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. İŞ BANKASI İŞTİRAK ENDEKSİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.619496,
+      "price": 0.60096,
       "returns": {
-        "1a": -7.33,
-        "6a": -32.07,
-        "1y": -22.96,
-        "3y": 7.84,
-        "5y": 542.04
+        "1a": -10.1,
+        "6a": -33.23,
+        "1y": -25.1,
+        "3y": 4.61,
+        "5y": 515.71
       }
     },
     "ATK": {
       "code": "ATK",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.245787,
+      "price": 0.24493,
       "returns": {
-        "1a": 0.03,
-        "6a": 5.72,
-        "1y": 20.59,
-        "3y": 133.88,
-        "5y": 441.27
+        "1a": -0.32,
+        "6a": 5.78,
+        "1y": 20.17,
+        "3y": 133.07,
+        "5y": 436.53
       }
     },
     "AUA": {
       "code": "AUA",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.191297,
+      "price": 0.191541,
       "returns": {
-        "1a": 2.32,
-        "6a": 14.89,
-        "1y": 31.76,
-        "3y": 134.71,
-        "5y": 488.9
+        "1a": 2.45,
+        "6a": 16.52,
+        "1y": 31.19,
+        "3y": 135.01,
+        "5y": 486.61
       }
     },
     "AUG": {
       "code": "AUG",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. İKİNCİ KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.663444,
+      "price": 0.660985,
       "returns": {
-        "1a": 1.99,
-        "6a": 3.46,
-        "1y": 11.79,
-        "3y": 102.78,
-        "5y": 338.42
+        "1a": 1.61,
+        "6a": 3.97,
+        "1y": 11.28,
+        "3y": 102.02,
+        "5y": 334.97
       }
     },
     "AVB": {
       "code": "AVB",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI (ABD DOLARI 5-15 YIL VADELİ) EMEKLİLİK YATIRIM FONU",
-      "price": 0.962871,
+      "price": 0.964491,
       "returns": {
-        "1a": 1.78,
-        "6a": 8.79,
-        "1y": 19.57,
-        "3y": 119.07,
-        "5y": 465.65
+        "1a": 1.95,
+        "6a": 9.16,
+        "1y": 19.54,
+        "3y": 119.44,
+        "5y": 463.94
       }
     },
     "AVD": {
       "code": "AVD",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.783133,
+      "price": 0.777055,
       "returns": {
-        "1a": 1.53,
-        "6a": -1.75,
-        "1y": 19.01,
-        "3y": 143.34,
-        "5y": 622.4
+        "1a": 0.75,
+        "6a": -1.62,
+        "1y": 17.87,
+        "3y": 141.45,
+        "5y": 613.23
       }
     },
     "AVG": {
       "code": "AVG",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.939093,
+      "price": 0.940054,
       "returns": {
-        "1a": 1.32,
-        "6a": 8.6,
-        "1y": 19.19,
-        "3y": 109.12,
-        "5y": 408.79
+        "1a": 1.43,
+        "6a": 8.86,
+        "1y": 19.13,
+        "3y": 109.33,
+        "5y": 407.14
       }
     },
     "AVJ": {
       "code": "AVJ",
       "name": "AGESA EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.111673,
+      "price": 0.111798,
       "returns": {
-        "1a": 2.95,
-        "6a": 20.48,
-        "1y": 45.33,
-        "3y": 244.56,
-        "5y": 462.78
+        "1a": 3.07,
+        "6a": 20.49,
+        "1y": 45.35,
+        "3y": 244.95,
+        "5y": 463.1
       }
     },
     "AVN": {
       "code": "AVN",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.131664,
+      "price": 0.131248,
       "returns": {
-        "1a": 0.74,
-        "6a": 7.15,
-        "1y": 25.5,
-        "3y": 147.54,
-        "5y": 537.26
+        "1a": 0.42,
+        "6a": 7.37,
+        "1y": 24.96,
+        "3y": 146.75,
+        "5y": 532.49
       }
     },
     "AVO": {
       "code": "AVO",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. ÖZEL SEKTÖR BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.161404,
+      "price": 0.161568,
       "returns": {
-        "1a": 2.96,
+        "1a": 3.07,
         "6a": 19.91,
         "1y": 44.31,
-        "3y": 240.61,
-        "5y": 465.62
+        "3y": 240.95,
+        "5y": 465.91
       }
     },
     "AVR": {
       "code": "AVR",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ YABANCI DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.526253,
+      "price": 0.505615,
       "returns": {
-        "1a": 12.76,
-        "6a": -9.51,
-        "1y": 38.89,
-        "3y": 170.34,
-        "5y": 488.7
+        "1a": 8.34,
+        "6a": -8.7,
+        "1y": 31.07,
+        "3y": 159.73,
+        "5y": 464.96
       }
     },
     "AYJ": {
       "code": "AYJ",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.105508,
+      "price": 0.105415,
       "returns": {
-        "1a": 1.62,
-        "6a": 7.42,
-        "1y": 30.51,
-        "3y": 136.81,
-        "5y": 431.23
+        "1a": 1.53,
+        "6a": 7.58,
+        "1y": 31.02,
+        "3y": 136.6,
+        "5y": 429.64
       }
     },
     "AZA": {
       "code": "AZA",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.298889,
+      "price": 0.299179,
       "returns": {
-        "1a": 0.89,
-        "6a": 15.18,
-        "1y": 34.82,
-        "3y": 169.61,
-        "5y": 481.38
+        "1a": 0.99,
+        "6a": 15.33,
+        "1y": 34.57,
+        "3y": 169.87,
+        "5y": 479.95
       }
     },
     "AZD": {
       "code": "AZD",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. BİRİNCİ KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 1.062182,
+      "price": 1.050117,
       "returns": {
-        "1a": 3.89,
-        "6a": 0.29,
-        "1y": 2.47,
-        "3y": 85.51,
-        "5y": 353.83
+        "1a": 2.71,
+        "6a": 0.95,
+        "1y": 1.16,
+        "3y": 83.4,
+        "5y": 347.88
       }
     },
     "AZH": {
       "code": "AZH",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 2.248666,
+      "price": 2.217611,
       "returns": {
-        "1a": -0.71,
-        "6a": -14.83,
-        "1y": 3.69,
-        "3y": 80.53,
-        "5y": 757.96
+        "1a": -2.08,
+        "6a": -15.1,
+        "1y": 2.35,
+        "3y": 78.04,
+        "5y": 738.94
       }
     },
     "AZK": {
       "code": "AZK",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.42719,
+      "price": 0.427514,
       "returns": {
-        "1a": 0.56,
-        "6a": 13.67,
-        "1y": 31.05,
-        "3y": 161.59,
-        "5y": 424.43
+        "1a": 0.63,
+        "6a": 13.86,
+        "1y": 30.8,
+        "3y": 161.79,
+        "5y": 423.65
       }
     },
     "AZL": {
       "code": "AZL",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.466406,
+      "price": 0.466828,
       "returns": {
-        "1a": 2.53,
-        "6a": 20.07,
-        "1y": 45.25,
-        "3y": 257.69,
-        "5y": 454.35
+        "1a": 2.63,
+        "6a": 20.04,
+        "1y": 45.19,
+        "3y": 258.02,
+        "5y": 455.01
       }
     },
     "AZS": {
       "code": "AZS",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.135557,
+      "price": 0.135132,
       "returns": {
-        "1a": 0.67,
-        "6a": 7.0,
-        "1y": 25.24,
-        "3y": 148.21,
-        "5y": 543.79
+        "1a": 0.35,
+        "6a": 7.22,
+        "1y": 24.7,
+        "3y": 147.43,
+        "5y": 539.59
       }
     },
     "AZY": {
       "code": "AZY",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. TARIM VE GIDA FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.272587,
+      "price": 0.272783,
       "returns": {
-        "1a": -0.86,
-        "6a": -3.01,
-        "1y": 20.22,
-        "3y": 80.94,
-        "5y": 368.96
+        "1a": -0.79,
+        "6a": -2.4,
+        "1y": 17.61,
+        "3y": 81.07,
+        "5y": 366.01
       }
     },
     "BAE": {
       "code": "BAE",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.011512,
+      "price": 0.011518,
       "returns": {
-        "1a": 0.66,
+        "1a": 0.72,
         "6a": null,
         "1y": null,
         "3y": null,
@@ -1203,10 +1203,10 @@
     "BBD": {
       "code": "BBD",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. BIST30 DIŞI ŞİRKETLER HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.007312,
+      "price": 0.007174,
       "returns": {
-        "1a": -3.89,
-        "6a": -27.14,
+        "1a": -5.7,
+        "6a": -28.5,
         "1y": null,
         "3y": null,
         "5y": null
@@ -1215,131 +1215,131 @@
     "BBH": {
       "code": "BBH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.966926,
+      "price": 0.950365,
       "returns": {
-        "1a": -0.93,
-        "6a": -13.74,
-        "1y": 19.28,
-        "3y": 120.19,
-        "5y": 959.18
+        "1a": -2.62,
+        "6a": -13.78,
+        "1y": 17.9,
+        "3y": 116.41,
+        "5y": 919.67
       }
     },
     "BEE": {
       "code": "BEE",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 1.000269,
+      "price": 0.993529,
       "returns": {
-        "1a": 0.58,
-        "6a": -4.7,
-        "1y": 25.6,
-        "3y": 147.92,
-        "5y": 622.49
+        "1a": -0.1,
+        "6a": -4.51,
+        "1y": 25.29,
+        "3y": 146.25,
+        "5y": 613.91
       }
     },
     "BEF": {
       "code": "BEF",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. OKS DİNAMİK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.190842,
+      "price": 0.190298,
       "returns": {
-        "1a": 1.91,
-        "6a": 3.1,
-        "1y": 24.84,
-        "3y": 135.19,
-        "5y": 656.83
+        "1a": 1.62,
+        "6a": 3.38,
+        "1y": 24.81,
+        "3y": 134.52,
+        "5y": 651.04
       }
     },
     "BEH": {
       "code": "BEH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.322834,
+      "price": 1.30481,
       "returns": {
-        "1a": -1.09,
-        "6a": -11.44,
-        "1y": 10.07,
-        "3y": 72.43,
-        "5y": 658.16
+        "1a": -2.44,
+        "6a": -11.73,
+        "1y": 9.28,
+        "3y": 70.08,
+        "5y": 641.93
       }
     },
     "BEI": {
       "code": "BEI",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.108678,
+      "price": 0.108564,
       "returns": {
-        "1a": 1.98,
-        "6a": 7.41,
-        "1y": 29.15,
-        "3y": 124.5,
-        "5y": 390.6
+        "1a": 1.87,
+        "6a": 7.56,
+        "1y": 29.04,
+        "3y": 124.27,
+        "5y": 389.8
       }
     },
     "BEK": {
       "code": "BEK",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. FİBA PORTFÖY BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.331848,
+      "price": 0.331752,
       "returns": {
-        "1a": 0.16,
-        "6a": 10.13,
-        "1y": 23.31,
-        "3y": 139.0,
-        "5y": 354.48
+        "1a": 0.13,
+        "6a": 10.27,
+        "1y": 23.04,
+        "3y": 138.94,
+        "5y": 352.15
       }
     },
     "BEO": {
       "code": "BEO",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.216299,
+      "price": 0.215384,
       "returns": {
-        "1a": 1.41,
-        "6a": -1.7,
-        "1y": 19.81,
-        "3y": 113.76,
-        "5y": 670.57
+        "1a": 0.99,
+        "6a": -1.25,
+        "1y": 19.59,
+        "3y": 112.85,
+        "5y": 663.26
       }
     },
     "BGE": {
       "code": "BGE",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. DENGELİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.504996,
+      "price": 0.502831,
       "returns": {
-        "1a": 3.72,
-        "6a": 12.14,
-        "1y": 63.98,
-        "3y": 278.2,
-        "5y": 1002.32
+        "1a": 3.28,
+        "6a": 11.24,
+        "1y": 63.61,
+        "3y": 276.58,
+        "5y": 994.18
       }
     },
     "BGK": {
       "code": "BGK",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.127358,
+      "price": 0.12746,
       "returns": {
-        "1a": 0.3,
-        "6a": 11.81,
-        "1y": 21.69,
-        "3y": 141.79,
-        "5y": 247.79
+        "1a": 0.38,
+        "6a": 12.14,
+        "1y": 21.62,
+        "3y": 141.99,
+        "5y": 246.62
       }
     },
     "BGL": {
       "code": "BGL",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.057823,
+      "price": 0.057265,
       "returns": {
-        "1a": 1.92,
-        "6a": -2.54,
-        "1y": -3.12,
-        "3y": 198.18,
+        "1a": 0.94,
+        "6a": -1.65,
+        "1y": -5.87,
+        "3y": 195.3,
         "5y": null
       }
     },
     "BHK": {
       "code": "BHK",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.018961,
+      "price": 0.018979,
       "returns": {
-        "1a": 0.34,
-        "6a": 16.6,
-        "1y": 40.01,
+        "1a": 0.44,
+        "6a": 16.59,
+        "1y": 40.0,
         "3y": null,
         "5y": null
       }
@@ -1347,277 +1347,277 @@
     "BHS": {
       "code": "BHS",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. SÜRDÜRÜLEBİLİRLİK  HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.121041,
+      "price": 0.119658,
       "returns": {
-        "1a": 0.85,
-        "6a": -5.9,
-        "1y": 15.95,
-        "3y": 104.71,
-        "5y": 670.27
+        "1a": -0.31,
+        "6a": -5.75,
+        "1y": 15.01,
+        "3y": 102.37,
+        "5y": 654.75
       }
     },
     "BHT": {
       "code": "BHT",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.107814,
+      "price": 0.105528,
       "returns": {
-        "1a": 1.95,
-        "6a": -22.42,
-        "1y": 17.42,
-        "3y": 113.3,
-        "5y": 633.43
+        "1a": -0.21,
+        "6a": -23.01,
+        "1y": 14.83,
+        "3y": 108.78,
+        "5y": 614.81
       }
     },
     "BKB": {
       "code": "BKB",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.623611,
+      "price": 0.623655,
       "returns": {
         "1a": 0.86,
-        "6a": 6.15,
-        "1y": 15.94,
-        "3y": 103.94,
-        "5y": 393.97
+        "6a": 6.44,
+        "1y": 15.68,
+        "3y": 103.95,
+        "5y": 392.64
       }
     },
     "BNA": {
       "code": "BNA",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.672479,
+      "price": 0.665484,
       "returns": {
-        "1a": 2.07,
-        "6a": -3.93,
-        "1y": 1.49,
-        "3y": 218.5,
-        "5y": 694.98
+        "1a": 1.01,
+        "6a": -3.14,
+        "1y": -1.3,
+        "3y": 215.19,
+        "5y": 683.89
       }
     },
     "BNB": {
       "code": "BNB",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.153006,
+      "price": 0.153152,
       "returns": {
-        "1a": 1.88,
-        "6a": 18.17,
-        "1y": 42.32,
-        "3y": 230.3,
-        "5y": 452.15
+        "1a": 1.97,
+        "6a": 18.18,
+        "1y": 42.21,
+        "3y": 230.61,
+        "5y": 451.28
       }
     },
     "BNK": {
       "code": "BNK",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.108607,
+      "price": 0.108032,
       "returns": {
-        "1a": -0.17,
-        "6a": 0.07,
-        "1y": 19.11,
-        "3y": 112.84,
-        "5y": 443.63
+        "1a": -0.7,
+        "6a": 0.11,
+        "1y": 18.22,
+        "3y": 111.72,
+        "5y": 436.35
       }
     },
     "BNL": {
       "code": "BNL",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.102568,
+      "price": 0.10212,
       "returns": {
-        "1a": -0.41,
-        "6a": 4.87,
-        "1y": 20.47,
-        "3y": 124.11,
-        "5y": 475.29
+        "1a": -0.84,
+        "6a": 4.95,
+        "1y": 20.64,
+        "3y": 123.13,
+        "5y": 471.36
       }
     },
     "BNO": {
       "code": "BNO",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş TEMETTÜ ÖDEYEN ŞİRKETLER HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.049143,
+      "price": 0.048885,
       "returns": {
-        "1a": -0.2,
-        "6a": -0.17,
-        "1y": 20.85,
-        "3y": 128.02,
+        "1a": -0.72,
+        "6a": -0.33,
+        "1y": 20.41,
+        "3y": 126.82,
         "5y": null
       }
     },
     "BNS": {
       "code": "BNS",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.128285,
+      "price": 0.127694,
       "returns": {
-        "1a": -0.42,
-        "6a": 4.01,
-        "1y": 21.9,
-        "3y": 138.51,
-        "5y": 470.94
+        "1a": -0.88,
+        "6a": 4.09,
+        "1y": 21.23,
+        "3y": 137.41,
+        "5y": 465.79
       }
     },
     "BNZ": {
       "code": "BNZ",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.102702,
+      "price": 0.102627,
       "returns": {
-        "1a": 1.78,
-        "6a": 9.6,
-        "1y": 32.11,
-        "3y": 130.38,
-        "5y": 447.01
+        "1a": 1.71,
+        "6a": 9.69,
+        "1y": 32.14,
+        "3y": 130.21,
+        "5y": 445.6
       }
     },
     "BPC": {
       "code": "BPC",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.085063,
+      "price": 0.08468,
       "returns": {
-        "1a": 1.14,
-        "6a": -1.1,
-        "1y": 28.33,
-        "3y": 134.25,
-        "5y": 371.81
+        "1a": 0.69,
+        "6a": -1.04,
+        "1y": 28.87,
+        "3y": 133.19,
+        "5y": 368.47
       }
     },
     "BPE": {
       "code": "BPE",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.767408,
+      "price": 0.760809,
       "returns": {
-        "1a": 1.29,
-        "6a": -1.67,
-        "1y": 17.97,
-        "3y": 112.48,
-        "5y": 611.1
+        "1a": 0.42,
+        "6a": -1.83,
+        "1y": 17.02,
+        "3y": 110.65,
+        "5y": 601.37
       }
     },
     "BPF": {
       "code": "BPF",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.176809,
+      "price": 0.176894,
       "returns": {
-        "1a": 0.48,
-        "6a": 13.38,
-        "1y": 32.46,
-        "3y": 144.12,
-        "5y": 389.13
+        "1a": 0.53,
+        "6a": 13.75,
+        "1y": 31.87,
+        "3y": 144.24,
+        "5y": 388.23
       }
     },
     "BPG": {
       "code": "BPG",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş.BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.281799,
+      "price": 0.281804,
       "returns": {
         "1a": 0.27,
-        "6a": 12.47,
-        "1y": 27.5,
-        "3y": 125.16,
-        "5y": 321.04
+        "6a": 12.87,
+        "1y": 26.92,
+        "3y": 125.17,
+        "5y": 320.04
       }
     },
     "BPH": {
       "code": "BPH",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.577831,
+      "price": 1.550701,
       "returns": {
-        "1a": -0.12,
-        "6a": -14.97,
-        "1y": 2.63,
-        "3y": 75.32,
-        "5y": 793.41
+        "1a": -1.84,
+        "6a": -15.48,
+        "1y": 0.93,
+        "3y": 72.31,
+        "5y": 769.08
       }
     },
     "BPI": {
       "code": "BPI",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.280803,
+      "price": 0.27658,
       "returns": {
-        "1a": -3.3,
-        "6a": -20.73,
-        "1y": 0.65,
-        "3y": 113.78,
-        "5y": 985.82
+        "1a": -4.75,
+        "6a": -21.0,
+        "1y": 0.04,
+        "3y": 110.56,
+        "5y": 958.23
       }
     },
     "BPJ": {
       "code": "BPJ",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.175641,
+      "price": 0.17383,
       "returns": {
-        "1a": 2.72,
-        "6a": 5.9,
-        "1y": 33.23,
-        "3y": 172.23,
-        "5y": 755.12
+        "1a": 1.66,
+        "6a": 5.48,
+        "1y": 31.85,
+        "3y": 169.42,
+        "5y": 741.55
       }
     },
     "BPK": {
       "code": "BPK",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. İKİNCİ KAMU DIŞ BORÇLANMA ARAÇLARI (ABD DOLARI 0-5 YIL VADELİ) EMEKLİLİK YATIRIM FONU",
-      "price": 0.810795,
+      "price": 0.811294,
       "returns": {
-        "1a": 1.75,
-        "6a": 10.95,
-        "1y": 22.64,
-        "3y": 114.88,
-        "5y": 393.38
+        "1a": 1.81,
+        "6a": 11.07,
+        "1y": 22.45,
+        "3y": 115.01,
+        "5y": 391.68
       }
     },
     "BPL": {
       "code": "BPL",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. BİRİNCİ PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.466271,
+      "price": 0.466746,
       "returns": {
-        "1a": 2.65,
-        "6a": 19.24,
-        "1y": 44.79,
-        "3y": 263.09,
-        "5y": 453.43
+        "1a": 2.76,
+        "6a": 19.23,
+        "1y": 44.62,
+        "3y": 263.46,
+        "5y": 453.82
       }
     },
     "BPN": {
       "code": "BPN",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.203539,
+      "price": 0.201293,
       "returns": {
-        "1a": 1.03,
-        "6a": -2.04,
-        "1y": 22.44,
-        "3y": 152.92,
-        "5y": 853.75
+        "1a": -0.08,
+        "6a": -2.31,
+        "1y": 21.09,
+        "3y": 150.12,
+        "5y": 836.68
       }
     },
     "BPO": {
       "code": "BPO",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS DİNAMİK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.223951,
+      "price": 0.221091,
       "returns": {
-        "1a": -0.98,
-        "6a": -16.5,
-        "1y": 14.6,
-        "3y": 134.18,
-        "5y": 763.54
+        "1a": -2.25,
+        "6a": -17.0,
+        "1y": 13.38,
+        "3y": 131.18,
+        "5y": 748.82
       }
     },
     "BPR": {
       "code": "BPR",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS MUHAFAZAKAR DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.121877,
+      "price": 0.121658,
       "returns": {
-        "1a": 1.6,
-        "6a": 14.38,
-        "1y": 42.4,
-        "3y": 252.13,
-        "5y": 630.06
+        "1a": 1.42,
+        "6a": 14.27,
+        "1y": 41.96,
+        "3y": 251.5,
+        "5y": 628.4
       }
     },
     "BPS": {
       "code": "BPS",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.322336,
+      "price": 0.318005,
       "returns": {
-        "1a": -0.97,
-        "6a": -20.61,
-        "1y": 10.1,
-        "3y": 115.06,
-        "5y": 810.61
+        "1a": -2.3,
+        "6a": -21.18,
+        "1y": 8.97,
+        "3y": 112.17,
+        "5y": 794.53
       }
     },
     "BPU": {
@@ -1626,20 +1626,20 @@
       "price": 0.781385,
       "returns": {
         "1a": 1.11,
-        "6a": 7.5,
-        "1y": 18.18,
+        "6a": 7.67,
+        "1y": 17.93,
         "3y": 110.69,
-        "5y": 422.39
+        "5y": 420.18
       }
     },
     "BSR": {
       "code": "BSR",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. SÜRDÜRÜLEBİLİRLİK FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.013401,
+      "price": 0.013231,
       "returns": {
-        "1a": 1.48,
-        "6a": -6.78,
-        "1y": 10.87,
+        "1a": 0.2,
+        "6a": -6.93,
+        "1y": 9.09,
         "3y": null,
         "5y": null
       }
@@ -1647,299 +1647,299 @@
     "BZY": {
       "code": "BZY",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.066026,
+      "price": 0.064704,
       "returns": {
-        "1a": 5.74,
-        "6a": -24.64,
-        "1y": 20.43,
-        "3y": 154.24,
-        "5y": 559.01
+        "1a": 3.62,
+        "6a": -24.16,
+        "1y": 17.1,
+        "3y": 149.15,
+        "5y": 545.62
       }
     },
     "CFA": {
       "code": "CFA",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.262957,
+      "price": 0.260478,
       "returns": {
-        "1a": 2.26,
-        "6a": -1.9,
-        "1y": 5.76,
-        "3y": 253.04,
-        "5y": 830.52
+        "1a": 1.3,
+        "6a": -1.11,
+        "1y": 3.26,
+        "3y": 249.71,
+        "5y": 818.37
       }
     },
     "CFB": {
       "code": "CFB",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.114931,
+      "price": 0.115049,
       "returns": {
-        "1a": 2.41,
-        "6a": 20.33,
-        "1y": 45.2,
-        "3y": 256.6,
-        "5y": 467.62
+        "1a": 2.52,
+        "6a": 20.32,
+        "1y": 45.14,
+        "3y": 256.96,
+        "5y": 468.54
       }
     },
     "CFC": {
       "code": "CFC",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. ORTA VADELİ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.063718,
+      "price": 0.06376,
       "returns": {
-        "1a": 0.79,
-        "6a": 13.04,
-        "1y": 29.47,
-        "3y": 183.61,
-        "5y": 429.84
+        "1a": 0.86,
+        "6a": 13.4,
+        "1y": 29.23,
+        "3y": 183.79,
+        "5y": 427.99
       }
     },
     "CFD": {
       "code": "CFD",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.126062,
+      "price": 0.126485,
       "returns": {
-        "1a": 1.72,
-        "6a": 7.68,
-        "1y": 18.13,
-        "3y": 118.06,
-        "5y": 429.09
+        "1a": 2.06,
+        "6a": 8.31,
+        "1y": 18.15,
+        "3y": 118.79,
+        "5y": 429.36
       }
     },
     "CFE": {
       "code": "CFE",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.127509,
+      "price": 0.12755,
       "returns": {
-        "1a": 2.16,
-        "6a": 9.21,
-        "1y": 31.66,
-        "3y": 153.49,
-        "5y": 471.99
+        "1a": 2.2,
+        "6a": 9.4,
+        "1y": 32.34,
+        "3y": 153.57,
+        "5y": 470.85
       }
     },
     "CFK": {
       "code": "CFK",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.081952,
+      "price": 0.081701,
       "returns": {
-        "1a": 1.26,
-        "6a": 4.47,
-        "1y": 34.36,
-        "3y": 188.01,
-        "5y": 495.93
+        "1a": 0.95,
+        "6a": 4.57,
+        "1y": 34.58,
+        "3y": 187.12,
+        "5y": 492.81
       }
     },
     "CFY": {
       "code": "CFY",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.104796,
+      "price": 0.104907,
       "returns": {
-        "1a": 3.12,
+        "1a": 3.23,
         "6a": 20.62,
-        "1y": 46.0,
-        "3y": 244.2,
-        "5y": 446.15
+        "1y": 46.01,
+        "3y": 244.57,
+        "5y": 446.5
       }
     },
     "CGE": {
       "code": "CGE",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. DENGELİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.382882,
+      "price": 0.380777,
       "returns": {
-        "1a": 1.95,
-        "6a": 3.77,
-        "1y": 17.21,
-        "3y": 194.73,
-        "5y": 1001.22
+        "1a": 1.39,
+        "6a": 3.43,
+        "1y": 16.61,
+        "3y": 193.11,
+        "5y": 988.87
       }
     },
     "CGG": {
       "code": "CGG",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.116,
+      "price": 0.116149,
       "returns": {
-        "1a": 0.62,
-        "6a": 12.79,
-        "1y": 29.8,
-        "3y": 178.14,
-        "5y": 416.61
+        "1a": 0.75,
+        "6a": 13.19,
+        "1y": 29.54,
+        "3y": 178.5,
+        "5y": 416.22
       }
     },
     "CHA": {
       "code": "CHA",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.293731,
+      "price": 0.291729,
       "returns": {
-        "1a": 1.34,
-        "6a": -0.5,
-        "1y": 16.62,
-        "3y": 211.6,
-        "5y": 1046.0
+        "1a": 0.65,
+        "6a": -0.45,
+        "1y": 15.87,
+        "3y": 209.48,
+        "5y": 1030.16
       }
     },
     "CHC": {
       "code": "CHC",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS MUHAFAZAKAR DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.141656,
+      "price": 0.14179,
       "returns": {
-        "1a": 1.75,
-        "6a": 15.89,
-        "1y": 39.31,
-        "3y": 291.36,
-        "5y": 618.37
+        "1a": 1.85,
+        "6a": 16.13,
+        "1y": 39.27,
+        "3y": 291.73,
+        "5y": 618.83
       }
     },
     "CHD": {
       "code": "CHD",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.392126,
+      "price": 0.388687,
       "returns": {
-        "1a": -0.39,
-        "6a": -3.67,
-        "1y": 24.69,
-        "3y": 147.77,
-        "5y": 1094.78
+        "1a": -1.27,
+        "6a": -3.66,
+        "1y": 24.62,
+        "3y": 145.6,
+        "5y": 1078.7
       }
     },
     "CHG": {
       "code": "CHG",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.471214,
+      "price": 0.465301,
       "returns": {
-        "1a": 0.84,
-        "6a": -5.09,
-        "1y": 8.32,
-        "3y": 116.84,
-        "5y": 1197.86
+        "1a": -0.42,
+        "6a": -5.06,
+        "1y": 7.1,
+        "3y": 114.12,
+        "5y": 1167.23
       }
     },
     "CHH": {
       "code": "CHH",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. BİRİNCİ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.531735,
+      "price": 1.509594,
       "returns": {
-        "1a": 0.84,
-        "6a": -10.33,
-        "1y": 10.24,
-        "3y": 103.46,
-        "5y": 899.29
+        "1a": -0.62,
+        "6a": -10.48,
+        "1y": 8.77,
+        "3y": 100.52,
+        "5y": 876.18
       }
     },
     "CHI": {
       "code": "CHI",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS DİNAMİK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.277058,
+      "price": 0.275565,
       "returns": {
-        "1a": 0.95,
-        "6a": -0.65,
-        "1y": 26.49,
-        "3y": 167.79,
-        "5y": 858.78
+        "1a": 0.4,
+        "6a": -0.74,
+        "1y": 26.34,
+        "3y": 166.35,
+        "5y": 849.37
       }
     },
     "CHK": {
       "code": "CHK",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.167321,
+      "price": 0.167584,
       "returns": {
-        "1a": 0.48,
-        "6a": 11.67,
-        "1y": 27.36,
-        "3y": 162.36,
-        "5y": 402.53
+        "1a": 0.64,
+        "6a": 12.1,
+        "1y": 27.22,
+        "3y": 162.77,
+        "5y": 401.91
       }
     },
     "CHL": {
       "code": "CHL",
       "name": "QNB SAĞLIK HAYAT  SİGORTA VE EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.21181,
+      "price": 0.211998,
       "returns": {
-        "1a": 2.6,
-        "6a": 20.28,
-        "1y": 45.8,
-        "3y": 264.65,
-        "5y": 468.95
+        "1a": 2.69,
+        "6a": 20.26,
+        "1y": 45.71,
+        "3y": 264.97,
+        "5y": 469.34
       }
     },
     "CHM": {
       "code": "CHM",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.667429,
+      "price": 0.663323,
       "returns": {
-        "1a": 1.23,
-        "6a": -5.05,
-        "1y": 14.71,
-        "3y": 159.32,
-        "5y": 1013.42
+        "1a": 0.61,
+        "6a": -4.96,
+        "1y": 13.71,
+        "3y": 157.73,
+        "5y": 1001.12
       }
     },
     "CHN": {
       "code": "CHN",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.366329,
+      "price": 0.363715,
       "returns": {
-        "1a": -0.04,
-        "6a": -3.98,
-        "1y": 7.71,
-        "3y": 133.86,
-        "5y": 644.69
+        "1a": -0.75,
+        "6a": -3.92,
+        "1y": 7.18,
+        "3y": 132.19,
+        "5y": 635.0
       }
     },
     "CHO": {
       "code": "CHO",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.383296,
+      "price": 0.379602,
       "returns": {
-        "1a": 1.11,
-        "6a": 0.24,
-        "1y": 15.51,
-        "3y": 182.33,
-        "5y": 1200.06
+        "1a": 0.13,
+        "6a": 0.42,
+        "1y": 14.67,
+        "3y": 179.61,
+        "5y": 1176.83
       }
     },
     "CHS": {
       "code": "CHS",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.160271,
+      "price": 0.159755,
       "returns": {
-        "1a": 0.19,
-        "6a": 8.23,
-        "1y": 26.75,
-        "3y": 163.29,
-        "5y": 579.34
+        "1a": -0.13,
+        "6a": 8.28,
+        "1y": 26.38,
+        "3y": 162.44,
+        "5y": 572.85
       }
     },
     "CHT": {
       "code": "CHT",
       "name": "QNB SAĞLIK HAYAT  SİGORTA VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.124011,
+      "price": 0.123242,
       "returns": {
-        "1a": -0.11,
-        "6a": 2.79,
-        "1y": 20.58,
-        "3y": 133.15,
-        "5y": 491.43
+        "1a": -0.73,
+        "6a": 2.82,
+        "1y": 19.89,
+        "3y": 131.7,
+        "5y": 483.06
       }
     },
     "CHU": {
       "code": "CHU",
       "name": "QNB SAĞLIK HAYAT SİGORTA VE EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.122509,
+      "price": 0.122221,
       "returns": {
-        "1a": 0.49,
-        "6a": 9.13,
-        "1y": 26.17,
-        "3y": 139.31,
-        "5y": 506.63
+        "1a": 0.25,
+        "6a": 9.19,
+        "1y": 26.18,
+        "3y": 138.75,
+        "5y": 502.94
       }
     },
     "EAE": {
       "code": "EAE",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.013258,
+      "price": 0.013129,
       "returns": {
-        "1a": 2.21,
-        "6a": -4.01,
-        "1y": 2.52,
+        "1a": 1.22,
+        "6a": -3.1,
+        "1y": -0.14,
         "3y": null,
         "5y": null
       }
@@ -1947,23 +1947,23 @@
     "EHG": {
       "code": "EHG",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OYAK PORTFÖY DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.392767,
+      "price": 0.391048,
       "returns": {
-        "1a": 1.29,
-        "6a": 5.62,
-        "1y": 25.81,
-        "3y": 154.25,
-        "5y": 533.61
+        "1a": 0.85,
+        "6a": 5.51,
+        "1y": 25.25,
+        "3y": 153.14,
+        "5y": 529.82
       }
     },
     "EHK": {
       "code": "EHK",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.012568,
+      "price": 0.012429,
       "returns": {
-        "1a": -0.09,
-        "6a": -10.52,
-        "1y": 24.24,
+        "1a": -1.19,
+        "6a": -10.48,
+        "1y": 23.28,
         "3y": null,
         "5y": null
       }
@@ -1971,70 +1971,70 @@
     "EIE": {
       "code": "EIE",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.66295,
+      "price": 0.656137,
       "returns": {
-        "1a": -1.49,
-        "6a": -7.89,
-        "1y": 11.32,
-        "3y": 95.37,
-        "5y": 594.17
+        "1a": -2.5,
+        "6a": -8.19,
+        "1y": 10.37,
+        "3y": 93.37,
+        "5y": 585.05
       }
     },
     "EIF": {
       "code": "EIF",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OYAK PORTFÖY KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.405198,
+      "price": 0.405796,
       "returns": {
-        "1a": -0.68,
-        "6a": 2.84,
-        "1y": 10.68,
-        "3y": 92.9,
-        "5y": 341.46
+        "1a": -0.53,
+        "6a": 3.41,
+        "1y": 10.54,
+        "3y": 93.18,
+        "5y": 340.53
       }
     },
     "EIG": {
       "code": "EIG",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.158009,
+      "price": 0.157831,
       "returns": {
-        "1a": -0.54,
-        "6a": 7.22,
-        "1y": 19.94,
-        "3y": 135.55,
-        "5y": 355.49
+        "1a": -0.65,
+        "6a": 7.38,
+        "1y": 19.52,
+        "3y": 135.28,
+        "5y": 353.22
       }
     },
     "EIH": {
       "code": "EIH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OYAK PORTFÖY HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.11642,
+      "price": 1.100817,
       "returns": {
-        "1a": 0.1,
-        "6a": -12.05,
-        "1y": 8.37,
-        "3y": 97.63,
-        "5y": 769.31
+        "1a": -1.3,
+        "6a": -12.35,
+        "1y": 7.01,
+        "3y": 94.87,
+        "5y": 748.09
       }
     },
     "EIK": {
       "code": "EIK",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.630088,
+      "price": 0.631001,
       "returns": {
-        "1a": 1.33,
-        "6a": 6.16,
-        "1y": 15.93,
-        "3y": 99.91,
-        "5y": 396.47
+        "1a": 1.48,
+        "6a": 6.54,
+        "1y": 15.89,
+        "3y": 100.2,
+        "5y": 395.98
       }
     },
     "EMI": {
       "code": "EMI",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. EMLAK SEKTÖRÜ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.007272,
+      "price": 0.007078,
       "returns": {
-        "1a": -8.11,
-        "6a": -28.06,
+        "1a": -10.56,
+        "6a": -29.35,
         "1y": null,
         "3y": null,
         "5y": null
@@ -2043,10 +2043,10 @@
     "EMY": {
       "code": "EMY",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.009799,
+      "price": 0.009702,
       "returns": {
-        "1a": 2.26,
-        "6a": -3.57,
+        "1a": 1.25,
+        "6a": -2.75,
         "1y": null,
         "3y": null,
         "5y": null
@@ -2055,11 +2055,11 @@
     "ENF": {
       "code": "ENF",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. ENERJİ SEKTÖRÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.01426,
+      "price": 0.014073,
       "returns": {
-        "1a": 2.72,
-        "6a": -23.28,
-        "1y": 4.19,
+        "1a": 1.37,
+        "6a": -22.43,
+        "1y": 2.49,
         "3y": null,
         "5y": null
       }
@@ -2067,347 +2067,347 @@
     "EST": {
       "code": "EST",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OYAK PORTFÖY STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.101056,
+      "price": 0.100803,
       "returns": {
-        "1a": 1.19,
-        "6a": 8.77,
-        "1y": 23.32,
-        "3y": 123.12,
-        "5y": 390.85
+        "1a": 0.93,
+        "6a": 8.74,
+        "1y": 23.0,
+        "3y": 122.56,
+        "5y": 387.11
       }
     },
     "FEA": {
       "code": "FEA",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. ÖZEL SEKTÖR BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.151009,
+      "price": 0.15115,
       "returns": {
-        "1a": 2.9,
-        "6a": 18.25,
-        "1y": 40.82,
-        "3y": 229.98,
-        "5y": 434.64
+        "1a": 2.99,
+        "6a": 18.24,
+        "1y": 40.83,
+        "3y": 230.29,
+        "5y": 434.87
       }
     },
     "FEF": {
       "code": "FEF",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. TACİRLER PORTFÖY DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.32513,
+      "price": 0.323239,
       "returns": {
-        "1a": 1.47,
-        "6a": 0.34,
-        "1y": 23.68,
-        "3y": 124.41,
-        "5y": 584.64
+        "1a": 0.88,
+        "6a": 0.14,
+        "1y": 23.07,
+        "3y": 123.1,
+        "5y": 574.81
       }
     },
     "FEI": {
       "code": "FEI",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.090461,
+      "price": 0.089995,
       "returns": {
-        "1a": -0.19,
-        "6a": -2.93,
-        "1y": 14.6,
-        "3y": 96.24,
-        "5y": 338.3
+        "1a": -0.7,
+        "6a": -2.55,
+        "1y": 13.96,
+        "3y": 95.23,
+        "5y": 331.82
       }
     },
     "FEN": {
       "code": "FEN",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.070933,
+      "price": 0.070756,
       "returns": {
-        "1a": 0.13,
-        "6a": 4.78,
-        "1y": 18.37,
-        "3y": 97.55,
-        "5y": 238.79
+        "1a": -0.12,
+        "6a": 4.9,
+        "1y": 18.04,
+        "3y": 97.06,
+        "5y": 235.27
       }
     },
     "FEO": {
       "code": "FEO",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.266869,
+      "price": 0.265725,
       "returns": {
-        "1a": -0.92,
-        "6a": 3.0,
-        "1y": 23.42,
-        "3y": 139.08,
-        "5y": 637.53
+        "1a": -1.35,
+        "6a": 3.16,
+        "1y": 22.56,
+        "3y": 138.05,
+        "5y": 631.56
       }
     },
     "FER": {
       "code": "FER",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.383642,
+      "price": 0.378592,
       "returns": {
-        "1a": -1.57,
-        "6a": -5.54,
-        "1y": 19.54,
-        "3y": 150.96,
-        "5y": 764.35
+        "1a": -2.87,
+        "6a": -5.8,
+        "1y": 18.38,
+        "3y": 147.66,
+        "5y": 747.19
       }
     },
     "FES": {
       "code": "FES",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.121829,
+      "price": 0.121497,
       "returns": {
-        "1a": 0.3,
-        "6a": 4.6,
-        "1y": 22.55,
-        "3y": 165.92,
-        "5y": 388.7
+        "1a": 0.02,
+        "6a": 4.45,
+        "1y": 22.18,
+        "3y": 165.2,
+        "5y": 386.63
       }
     },
     "FET": {
       "code": "FET",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.146082,
+      "price": 0.146224,
       "returns": {
-        "1a": 2.46,
+        "1a": 2.56,
         "6a": 19.66,
-        "1y": 44.82,
-        "3y": 248.78,
-        "5y": 428.75
+        "1y": 44.8,
+        "3y": 249.12,
+        "5y": 428.92
       }
     },
     "FFC": {
       "code": "FFC",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. TEKNOLOJİ SEKTÖRÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.091856,
+      "price": 0.090345,
       "returns": {
-        "1a": 6.26,
-        "6a": -12.75,
-        "1y": 25.5,
-        "3y": 209.33,
+        "1a": 4.52,
+        "6a": -12.44,
+        "1y": 22.51,
+        "3y": 204.24,
         "5y": null
       }
     },
     "FFZ": {
       "code": "FFZ",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. INVEO PORTFÖY FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.085142,
+      "price": 0.08451,
       "returns": {
-        "1a": 4.11,
-        "6a": -4.38,
-        "1y": 13.26,
-        "3y": 150.12,
+        "1a": 3.34,
+        "6a": -4.08,
+        "1y": 11.94,
+        "3y": 148.27,
         "5y": null
       }
     },
     "FGF": {
       "code": "FGF",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.082071,
+      "price": 0.081772,
       "returns": {
-        "1a": 0.7,
-        "6a": 8.39,
-        "1y": 22.89,
-        "3y": 120.61,
-        "5y": 342.6
+        "1a": 0.33,
+        "6a": 8.16,
+        "1y": 22.84,
+        "3y": 119.81,
+        "5y": 339.66
       }
     },
     "FGH": {
       "code": "FGH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.106272,
+      "price": 0.10604,
       "returns": {
-        "1a": 1.04,
-        "6a": 3.53,
-        "1y": 24.03,
-        "3y": 107.05,
-        "5y": 357.69
+        "1a": 0.82,
+        "6a": 3.42,
+        "1y": 23.85,
+        "3y": 106.6,
+        "5y": 356.01
       }
     },
     "FIC": {
       "code": "FIC",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.157723,
+      "price": 0.156457,
       "returns": {
-        "1a": -4.17,
-        "6a": -35.37,
-        "1y": -24.07,
-        "3y": 53.84,
-        "5y": 603.81
+        "1a": -4.94,
+        "6a": -34.76,
+        "1y": -24.83,
+        "3y": 52.6,
+        "5y": 593.91
       }
     },
     "FIE": {
       "code": "FIE",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.107252,
+      "price": 0.107376,
       "returns": {
-        "1a": 2.74,
-        "6a": 19.9,
+        "1a": 2.86,
+        "6a": 19.91,
         "1y": 44.75,
-        "3y": 242.59,
-        "5y": 428.88
+        "3y": 242.99,
+        "5y": 429.23
       }
     },
     "FIF": {
       "code": "FIF",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. İSTANBUL PORTFÖY DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.195305,
+      "price": 0.193856,
       "returns": {
-        "1a": -1.58,
-        "6a": -19.94,
-        "1y": 0.56,
-        "3y": 117.73,
-        "5y": 545.25
+        "1a": -2.31,
+        "6a": -19.77,
+        "1y": -1.28,
+        "3y": 116.11,
+        "5y": 542.35
       }
     },
     "FIG": {
       "code": "FIG",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.158758,
+      "price": 0.156688,
       "returns": {
-        "1a": -1.85,
-        "6a": -5.32,
-        "1y": 19.0,
-        "3y": 165.93,
-        "5y": 559.21
+        "1a": -3.13,
+        "6a": -5.68,
+        "1y": 17.66,
+        "3y": 162.46,
+        "5y": 551.29
       }
     },
     "FIH": {
       "code": "FIH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.157923,
+      "price": 0.15678,
       "returns": {
-        "1a": 0.75,
-        "6a": 3.12,
-        "1y": 22.88,
-        "3y": 188.04,
-        "5y": 812.64
+        "1a": 0.02,
+        "6a": 2.93,
+        "1y": 22.02,
+        "3y": 185.95,
+        "5y": 798.04
       }
     },
     "FII": {
       "code": "FII",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.103509,
+      "price": 0.102975,
       "returns": {
-        "1a": 1.41,
-        "6a": -2.09,
-        "1y": 26.48,
-        "3y": 128.03,
-        "5y": 363.07
+        "1a": 0.88,
+        "6a": -2.24,
+        "1y": 26.28,
+        "3y": 126.86,
+        "5y": 360.02
       }
     },
     "FIK": {
       "code": "FIK",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.211099,
+      "price": 0.209837,
       "returns": {
-        "1a": 2.01,
-        "6a": 10.37,
-        "1y": 34.67,
-        "3y": 182.62,
-        "5y": 617.39
+        "1a": 1.4,
+        "6a": 10.9,
+        "1y": 33.06,
+        "3y": 180.93,
+        "5y": 607.12
       }
     },
     "FIM": {
       "code": "FIM",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.181992,
+      "price": 0.181935,
       "returns": {
-        "1a": 2.42,
+        "1a": 2.38,
         "6a": 11.69,
-        "1y": 32.89,
-        "3y": 186.91,
-        "5y": 541.09
+        "1y": 32.67,
+        "3y": 186.82,
+        "5y": 539.47
       }
     },
     "FIR": {
       "code": "FIR",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OSMANLI PORTFÖY DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.259081,
+      "price": 0.258146,
       "returns": {
-        "1a": 0.54,
-        "6a": -4.62,
-        "1y": 8.33,
-        "3y": 157.02,
-        "5y": 620.37
+        "1a": 0.17,
+        "6a": -4.28,
+        "1y": 7.17,
+        "3y": 156.09,
+        "5y": 611.48
       }
     },
     "FIS": {
       "code": "FIS",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.112714,
+      "price": 0.112486,
       "returns": {
-        "1a": 1.91,
-        "6a": 9.86,
-        "1y": 31.54,
-        "3y": 133.05,
-        "5y": 385.33
+        "1a": 1.71,
+        "6a": 9.91,
+        "1y": 32.02,
+        "3y": 132.58,
+        "5y": 383.48
       }
     },
     "FIU": {
       "code": "FIU",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.211875,
+      "price": 0.20967,
       "returns": {
-        "1a": 1.08,
-        "6a": -8.42,
-        "1y": 21.93,
-        "3y": 142.76,
-        "5y": 562.67
+        "1a": 0.03,
+        "6a": -8.81,
+        "1y": 20.97,
+        "3y": 140.24,
+        "5y": 553.67
       }
     },
     "FIV": {
       "code": "FIV",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.174925,
+      "price": 0.173327,
       "returns": {
-        "1a": 0.71,
-        "6a": -4.72,
-        "1y": 24.59,
-        "3y": 147.12,
-        "5y": 470.31
+        "1a": -0.21,
+        "6a": -5.1,
+        "1y": 23.67,
+        "3y": 144.86,
+        "5y": 463.65
       }
     },
     "FIY": {
       "code": "FIY",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.113684,
+      "price": 0.113792,
       "returns": {
-        "1a": 2.75,
-        "6a": 22.75,
-        "1y": 47.8,
-        "3y": 249.72,
-        "5y": 461.51
+        "1a": 2.85,
+        "6a": 22.74,
+        "1y": 47.79,
+        "3y": 250.05,
+        "5y": 461.8
       }
     },
     "FIZ": {
       "code": "FIZ",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. OKS MUHAFAZAKAR DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.108676,
+      "price": 0.10866,
       "returns": {
-        "1a": 2.24,
-        "6a": 15.37,
-        "1y": 37.31,
-        "3y": 262.6,
-        "5y": 560.08
+        "1a": 2.22,
+        "6a": 15.31,
+        "1y": 37.14,
+        "3y": 262.55,
+        "5y": 559.74
       }
     },
     "FJG": {
       "code": "FJG",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş.  RE-PIE PORTFÖY DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.13567,
+      "price": 0.137274,
       "returns": {
-        "1a": 1.89,
-        "6a": -15.94,
-        "1y": 1.7,
-        "3y": 155.2,
-        "5y": 920.84
+        "1a": 3.1,
+        "6a": -14.31,
+        "1y": 2.62,
+        "3y": 158.21,
+        "5y": 927.58
       }
     },
     "FOA": {
       "code": "FOA",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. AZİMUT FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.01646,
+      "price": 0.016391,
       "returns": {
-        "1a": 2.38,
-        "6a": 8.36,
-        "1y": 35.01,
+        "1a": 1.95,
+        "6a": 8.38,
+        "1y": 34.24,
         "3y": null,
         "5y": null
       }
@@ -2415,287 +2415,287 @@
     "FVI": {
       "code": "FVI",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş ESG SÜRDÜRÜLEBİLİRLİK FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.027716,
+      "price": 0.027427,
       "returns": {
-        "1a": 1.32,
-        "6a": -6.85,
-        "1y": 17.15,
-        "3y": 89.95,
+        "1a": 0.27,
+        "6a": -6.76,
+        "1y": 15.82,
+        "3y": 87.97,
         "5y": null
       }
     },
     "FYL": {
       "code": "FYL",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.125174,
+      "price": 0.124783,
       "returns": {
-        "1a": 1.68,
-        "6a": 3.54,
-        "1y": 31.65,
-        "3y": 153.63,
-        "5y": 537.83
+        "1a": 1.36,
+        "6a": 3.72,
+        "1y": 31.7,
+        "3y": 152.84,
+        "5y": 534.12
       }
     },
     "FYN": {
       "code": "FYN",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.179195,
+      "price": 0.178768,
       "returns": {
-        "1a": 2.08,
-        "6a": 11.76,
-        "1y": 37.12,
-        "3y": 168.94,
-        "5y": 616.81
+        "1a": 1.83,
+        "6a": 11.87,
+        "1y": 36.75,
+        "3y": 168.3,
+        "5y": 612.56
       }
     },
     "FYU": {
       "code": "FYU",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.151171,
+      "price": 0.15081,
       "returns": {
-        "1a": 2.09,
-        "6a": 11.48,
-        "1y": 36.5,
-        "3y": 157.58,
-        "5y": 567.86
+        "1a": 1.85,
+        "6a": 11.55,
+        "1y": 36.15,
+        "3y": 156.97,
+        "5y": 563.95
       }
     },
     "FYY": {
       "code": "FYY",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.106183,
+      "price": 0.105758,
       "returns": {
-        "1a": 1.0,
-        "6a": -0.9,
-        "1y": 26.03,
-        "3y": 135.23,
-        "5y": 440.07
+        "1a": 0.6,
+        "6a": -0.97,
+        "1y": 26.1,
+        "3y": 134.29,
+        "5y": 436.35
       }
     },
     "GCK": {
       "code": "GCK",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.114792,
+      "price": 0.114508,
       "returns": {
-        "1a": 0.96,
-        "6a": 5.24,
-        "1y": 27.18,
-        "3y": 126.95,
-        "5y": 449.59
+        "1a": 0.71,
+        "6a": 5.26,
+        "1y": 27.73,
+        "3y": 126.39,
+        "5y": 446.94
       }
     },
     "GCN": {
       "code": "GCN",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. YENİ TEKNOLOJİLER HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.058207,
+      "price": 0.056968,
       "returns": {
-        "1a": 3.03,
-        "6a": -18.32,
-        "1y": 18.76,
-        "3y": 154.67,
+        "1a": 0.83,
+        "6a": -18.38,
+        "1y": 15.63,
+        "3y": 149.25,
         "5y": null
       }
     },
     "GCS": {
       "code": "GCS",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.118563,
+      "price": 0.118328,
       "returns": {
-        "1a": 0.2,
-        "6a": 7.32,
-        "1y": 25.74,
-        "3y": 133.24,
-        "5y": 499.86
+        "1a": 0.01,
+        "6a": 7.47,
+        "1y": 25.93,
+        "3y": 132.78,
+        "5y": 496.71
       }
     },
     "GCT": {
       "code": "GCT",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. EMTİA FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.071215,
+      "price": 0.071205,
       "returns": {
-        "1a": 0.68,
-        "6a": -2.92,
-        "1y": 19.3,
-        "3y": 171.46,
+        "1a": 0.67,
+        "6a": -3.03,
+        "1y": 18.93,
+        "3y": 171.42,
         "5y": null
       }
     },
     "GCV": {
       "code": "GCV",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.124033,
+      "price": 0.124166,
       "returns": {
-        "1a": 2.44,
-        "6a": 19.95,
-        "1y": 45.66,
-        "3y": 259.16,
-        "5y": 496.92
+        "1a": 2.55,
+        "6a": 19.94,
+        "1y": 45.63,
+        "3y": 259.55,
+        "5y": 497.18
       }
     },
     "GCY": {
       "code": "GCY",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.054131,
+      "price": 0.054192,
       "returns": {
-        "1a": 1.66,
-        "6a": 2.11,
-        "1y": 15.12,
-        "3y": 146.73,
+        "1a": 1.77,
+        "6a": 3.54,
+        "1y": 14.46,
+        "3y": 147.01,
         "5y": null
       }
     },
     "GDV": {
       "code": "GDV",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.1091,
+      "price": 0.109209,
       "returns": {
-        "1a": 2.89,
+        "1a": 3.0,
         "6a": 20.5,
         "1y": 45.52,
-        "3y": 243.72,
-        "5y": 456.18
+        "3y": 244.06,
+        "5y": 456.48
       }
     },
     "GEA": {
       "code": "GEA",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.244518,
+      "price": 0.241465,
       "returns": {
-        "1a": -1.18,
-        "6a": -24.68,
-        "1y": -0.83,
-        "3y": 84.38,
-        "5y": 460.67
+        "1a": -2.42,
+        "6a": -24.86,
+        "1y": -1.84,
+        "3y": 82.08,
+        "5y": 450.77
       }
     },
     "GED": {
       "code": "GED",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. TEMETTÜ ÖDEYEN ŞİRKETLER HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.197352,
+      "price": 0.19443,
       "returns": {
-        "1a": 0.58,
-        "6a": -10.8,
-        "1y": 14.88,
-        "3y": 112.77,
-        "5y": 262.8
+        "1a": -0.91,
+        "6a": -11.25,
+        "1y": 13.14,
+        "3y": 109.62,
+        "5y": 256.96
       }
     },
     "GEF": {
       "code": "GEF",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DİNAMİK DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.990037,
+      "price": 0.981311,
       "returns": {
-        "1a": 0.37,
-        "6a": -4.69,
-        "1y": 19.27,
-        "3y": 132.02,
-        "5y": 760.38
+        "1a": -0.52,
+        "6a": -4.74,
+        "1y": 18.24,
+        "3y": 129.97,
+        "5y": 742.98
       }
     },
     "GEG": {
       "code": "GEG",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.644319,
+      "price": 0.635009,
       "returns": {
-        "1a": 0.41,
-        "6a": -13.07,
-        "1y": 10.28,
-        "3y": 102.01,
-        "5y": 918.96
+        "1a": -1.04,
+        "6a": -13.19,
+        "1y": 8.79,
+        "3y": 99.09,
+        "5y": 891.74
       }
     },
     "GEH": {
       "code": "GEH",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 2.520588,
+      "price": 2.484388,
       "returns": {
-        "1a": 0.3,
-        "6a": -13.36,
-        "1y": 8.55,
-        "3y": 94.39,
-        "5y": 855.82
+        "1a": -1.14,
+        "6a": -13.35,
+        "1y": 7.13,
+        "3y": 91.6,
+        "5y": 830.44
       }
     },
     "GEK": {
       "code": "GEK",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.469508,
+      "price": 0.469633,
       "returns": {
-        "1a": 0.9,
-        "6a": 10.74,
-        "1y": 23.24,
-        "3y": 154.26,
-        "5y": 425.39
+        "1a": 0.93,
+        "6a": 11.03,
+        "1y": 22.96,
+        "3y": 154.32,
+        "5y": 423.92
       }
     },
     "GEL": {
       "code": "GEL",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.499588,
+      "price": 0.500049,
       "returns": {
-        "1a": 2.51,
-        "6a": 19.83,
-        "1y": 44.97,
-        "3y": 260.16,
-        "5y": 461.83
+        "1a": 2.6,
+        "6a": 19.81,
+        "1y": 44.93,
+        "3y": 260.49,
+        "5y": 462.44
       }
     },
     "GES": {
       "code": "GES",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.16299,
+      "price": 0.16244,
       "returns": {
-        "1a": 1.06,
-        "6a": 3.48,
-        "1y": 27.5,
-        "3y": 134.28,
-        "5y": 479.91
+        "1a": 0.71,
+        "6a": 3.44,
+        "1y": 27.16,
+        "3y": 133.49,
+        "5y": 476.25
       }
     },
     "GEU": {
       "code": "GEU",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.615052,
+      "price": 0.615604,
       "returns": {
-        "1a": 2.14,
-        "6a": 13.84,
-        "1y": 29.12,
-        "3y": 133.58,
-        "5y": 400.28
+        "1a": 2.23,
+        "6a": 13.89,
+        "1y": 28.96,
+        "3y": 133.79,
+        "5y": 400.06
       }
     },
     "GEV": {
       "code": "GEV",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.066972,
+      "price": 0.066254,
       "returns": {
-        "1a": 2.35,
-        "6a": -4.24,
-        "1y": 0.25,
-        "3y": 234.22,
+        "1a": 1.25,
+        "6a": -3.43,
+        "1y": -2.51,
+        "3y": 230.64,
         "5y": null
       }
     },
     "GFH": {
       "code": "GFH",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.067863,
+      "price": 0.067074,
       "returns": {
-        "1a": 0.79,
-        "6a": -9.04,
-        "1y": 10.71,
-        "3y": 90.1,
+        "1a": -0.39,
+        "6a": -9.06,
+        "1y": 9.46,
+        "3y": 87.89,
         "5y": null
       }
     },
     "GGJ": {
       "code": "GGJ",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. GÜMÜŞ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.009612,
+      "price": 0.009389,
       "returns": {
-        "1a": -0.25,
-        "6a": -30.69,
-        "1y": -26.52,
+        "1a": -2.56,
+        "6a": -29.47,
+        "1y": -30.62,
         "3y": null,
         "5y": null
       }
@@ -2703,251 +2703,251 @@
     "GHA": {
       "code": "GHA",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.696748,
+      "price": 0.688869,
       "returns": {
-        "1a": 1.74,
-        "6a": -5.14,
-        "1y": -2.66,
-        "3y": 201.58,
-        "5y": 649.66
+        "1a": 0.59,
+        "6a": -4.44,
+        "1y": -5.66,
+        "3y": 198.17,
+        "5y": 638.42
       }
     },
     "GHD": {
       "code": "GHD",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.153491,
+      "price": 0.153193,
       "returns": {
-        "1a": 0.21,
-        "6a": 6.64,
-        "1y": 25.78,
-        "3y": 142.33,
-        "5y": 514.87
+        "1a": 0.01,
+        "6a": 6.92,
+        "1y": 25.4,
+        "3y": 141.86,
+        "5y": 510.21
       }
     },
     "GHE": {
       "code": "GHE",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 1.08556,
+      "price": 1.075703,
       "returns": {
-        "1a": 0.25,
-        "6a": -4.96,
-        "1y": 19.02,
-        "3y": 124.39,
-        "5y": 690.54
+        "1a": -0.66,
+        "6a": -4.98,
+        "1y": 18.1,
+        "3y": 122.35,
+        "5y": 674.04
       }
     },
     "GHF": {
       "code": "GHF",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.32808,
+      "price": 0.328191,
       "returns": {
-        "1a": 0.91,
-        "6a": 11.32,
-        "1y": 24.51,
-        "3y": 161.22,
-        "5y": 463.49
+        "1a": 0.95,
+        "6a": 11.58,
+        "1y": 24.25,
+        "3y": 161.3,
+        "5y": 461.43
       }
     },
     "GHG": {
       "code": "GHG",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 1.255312,
+      "price": 1.256734,
       "returns": {
-        "1a": 1.08,
-        "6a": 7.19,
-        "1y": 18.25,
-        "3y": 112.13,
-        "5y": 412.86
+        "1a": 1.2,
+        "6a": 7.62,
+        "1y": 18.1,
+        "3y": 112.37,
+        "5y": 411.82
       }
     },
     "GHH": {
       "code": "GHH",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.377444,
+      "price": 0.374296,
       "returns": {
-        "1a": 2.5,
-        "6a": -5.32,
-        "1y": 19.9,
-        "3y": 130.25,
-        "5y": 674.51
+        "1a": 1.65,
+        "6a": -4.89,
+        "1y": 18.71,
+        "3y": 128.33,
+        "5y": 661.34
       }
     },
     "GHI": {
       "code": "GHI",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.113745,
+      "price": 0.113161,
       "returns": {
-        "1a": 0.1,
-        "6a": 1.96,
-        "1y": 20.13,
-        "3y": 121.13,
-        "5y": 461.4
+        "1a": -0.42,
+        "6a": 2.05,
+        "1y": 19.33,
+        "3y": 119.99,
+        "5y": 453.63
       }
     },
     "GHJ": {
       "code": "GHJ",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.247263,
+      "price": 0.243913,
       "returns": {
-        "1a": -0.6,
-        "6a": -8.92,
-        "1y": 17.38,
-        "3y": 118.91,
-        "5y": 1018.33
+        "1a": -1.95,
+        "6a": -9.1,
+        "1y": 15.9,
+        "3y": 115.95,
+        "5y": 991.53
       }
     },
     "GHK": {
       "code": "GHK",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DIŞ BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.880957,
+      "price": 0.881915,
       "returns": {
-        "1a": 1.22,
-        "6a": 7.49,
-        "1y": 18.92,
-        "3y": 113.99,
-        "5y": 415.38
+        "1a": 1.33,
+        "6a": 7.92,
+        "1y": 18.76,
+        "3y": 114.22,
+        "5y": 414.22
       }
     },
     "GHL": {
       "code": "GHL",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.15674,
+      "price": 0.156045,
       "returns": {
-        "1a": 1.1,
-        "6a": -0.48,
-        "1y": 26.5,
-        "3y": 132.74,
-        "5y": 413.35
+        "1a": 0.65,
+        "6a": -0.56,
+        "1y": 26.47,
+        "3y": 131.71,
+        "5y": 409.97
       }
     },
     "GHM": {
       "code": "GHM",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.221966,
+      "price": 0.220005,
       "returns": {
-        "1a": 0.67,
-        "6a": -3.69,
-        "1y": 21.12,
-        "3y": 140.7,
-        "5y": 864.69
+        "1a": -0.22,
+        "6a": -3.77,
+        "1y": 20.21,
+        "3y": 138.57,
+        "5y": 847.6
       }
     },
     "GHN": {
       "code": "GHN",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.208381,
+      "price": 0.206727,
       "returns": {
-        "1a": 0.44,
-        "6a": 1.62,
-        "1y": 25.78,
-        "3y": 186.97,
-        "5y": 875.84
+        "1a": -0.35,
+        "6a": 1.58,
+        "1y": 24.81,
+        "3y": 184.69,
+        "5y": 860.72
       }
     },
     "GHO": {
       "code": "GHO",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. ÜÇÜNCÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.398452,
+      "price": 0.395294,
       "returns": {
-        "1a": 5.19,
-        "6a": 8.05,
-        "1y": 31.63,
-        "3y": 196.63,
-        "5y": 584.12
+        "1a": 4.36,
+        "6a": 9.03,
+        "1y": 29.59,
+        "3y": 194.28,
+        "5y": 572.22
       }
     },
     "GHP": {
       "code": "GHP",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.155635,
+      "price": 0.155664,
       "returns": {
-        "1a": 1.89,
-        "6a": 17.18,
-        "1y": 40.77,
-        "3y": 262.76,
-        "5y": 694.46
+        "1a": 1.91,
+        "6a": 17.32,
+        "1y": 40.66,
+        "3y": 262.83,
+        "5y": 693.84
       }
     },
     "GHT": {
       "code": "GHT",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.124865,
+      "price": 0.124037,
       "returns": {
-        "1a": 0.9,
-        "6a": -4.65,
-        "1y": 10.08,
-        "3y": 118.41,
-        "5y": 324.91
+        "1a": 0.24,
+        "6a": -4.51,
+        "1y": 10.56,
+        "3y": 116.97,
+        "5y": 321.19
       }
     },
     "GHU": {
       "code": "GHU",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.270539,
+      "price": 0.267742,
       "returns": {
-        "1a": -0.47,
-        "6a": -17.07,
-        "1y": 19.98,
-        "3y": 131.48,
-        "5y": 826.03
+        "1a": -1.5,
+        "6a": -17.29,
+        "1y": 19.14,
+        "3y": 129.09,
+        "5y": 810.75
       }
     },
     "GHV": {
       "code": "GHV",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS DENGELİ KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.101616,
+      "price": 0.101732,
       "returns": {
-        "1a": 2.87,
-        "6a": 18.83,
-        "1y": 41.93,
-        "3y": 192.77,
-        "5y": 426.26
+        "1a": 2.98,
+        "6a": 18.84,
+        "1y": 41.96,
+        "3y": 193.11,
+        "5y": 426.07
       }
     },
     "GHY": {
       "code": "GHY",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS DİNAMİK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.231717,
+      "price": 0.229921,
       "returns": {
-        "1a": 0.39,
-        "6a": -10.86,
-        "1y": 19.85,
-        "3y": 149.54,
-        "5y": 788.42
+        "1a": -0.39,
+        "6a": -11.02,
+        "1y": 19.04,
+        "3y": 147.61,
+        "5y": 777.26
       }
     },
     "GHZ": {
       "code": "GHZ",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. OKS TEMKİNLİ KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.086122,
+      "price": 0.086221,
       "returns": {
-        "1a": 2.88,
-        "6a": 18.77,
-        "1y": 41.66,
-        "3y": 203.07,
-        "5y": 381.53
+        "1a": 3.0,
+        "6a": 18.78,
+        "1y": 41.69,
+        "3y": 203.41,
+        "5y": 381.95
       }
     },
     "GKB": {
       "code": "GKB",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.212888,
+      "price": 0.21304,
       "returns": {
-        "1a": 2.07,
-        "6a": 15.16,
-        "1y": 32.45,
-        "3y": 164.04,
-        "5y": 396.29
+        "1a": 2.14,
+        "6a": 15.34,
+        "1y": 32.43,
+        "3y": 164.23,
+        "5y": 395.57
       }
     },
     "GMF": {
       "code": "GMF",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. GÜMÜŞ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.01699,
+      "price": 0.016598,
       "returns": {
-        "1a": 0.31,
-        "6a": -24.44,
-        "1y": -20.7,
+        "1a": -2.01,
+        "6a": -22.95,
+        "1y": -24.79,
         "3y": null,
         "5y": null
       }
@@ -2955,179 +2955,179 @@
     "GRA": {
       "code": "GRA",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.664848,
+      "price": 0.65784,
       "returns": {
-        "1a": 1.61,
-        "6a": -4.6,
-        "1y": -1.18,
-        "3y": 197.25,
-        "5y": 643.89
+        "1a": 0.54,
+        "6a": -4.0,
+        "1y": -4.18,
+        "3y": 194.12,
+        "5y": 633.24
       }
     },
     "HEA": {
       "code": "HEA",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.581543,
+      "price": 0.57602,
       "returns": {
-        "1a": 1.75,
-        "6a": -4.04,
-        "1y": -1.85,
-        "3y": 196.53,
-        "5y": 638.05
+        "1a": 0.78,
+        "6a": -3.04,
+        "1y": -4.88,
+        "3y": 193.71,
+        "5y": 628.42
       }
     },
     "HEB": {
       "code": "HEB",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.176729,
+      "price": 0.176141,
       "returns": {
-        "1a": 0.27,
-        "6a": 4.9,
-        "1y": 25.34,
-        "3y": 137.97,
-        "5y": 451.49
+        "1a": -0.06,
+        "6a": 5.01,
+        "1y": 25.07,
+        "3y": 137.18,
+        "5y": 448.95
       }
     },
     "HEC": {
       "code": "HEC",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.107618,
+      "price": 0.107364,
       "returns": {
-        "1a": 0.81,
-        "6a": 7.9,
-        "1y": 24.94,
-        "3y": 146.62,
-        "5y": 492.15
+        "1a": 0.58,
+        "6a": 8.02,
+        "1y": 25.19,
+        "3y": 146.04,
+        "5y": 489.39
       }
     },
     "HED": {
       "code": "HED",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.368499,
+      "price": 0.368795,
       "returns": {
-        "1a": 1.22,
-        "6a": 7.82,
-        "1y": 18.79,
-        "3y": 116.9,
-        "5y": 424.43
+        "1a": 1.3,
+        "6a": 8.16,
+        "1y": 18.6,
+        "3y": 117.07,
+        "5y": 423.6
       }
     },
     "HEE": {
       "code": "HEE",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.149581,
+      "price": 0.149203,
       "returns": {
-        "1a": 1.39,
-        "6a": 3.55,
-        "1y": 28.49,
-        "3y": 125.23,
-        "5y": 318.61
+        "1a": 1.13,
+        "6a": 3.42,
+        "1y": 28.5,
+        "3y": 124.66,
+        "5y": 316.83
       }
     },
     "HEG": {
       "code": "HEG",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.104908,
+      "price": 0.105012,
       "returns": {
-        "1a": 2.78,
-        "6a": 20.08,
+        "1a": 2.88,
+        "6a": 20.07,
         "1y": 44.92,
-        "3y": 239.73,
-        "5y": 448.14
+        "3y": 240.06,
+        "5y": 448.45
       }
     },
     "HEI": {
       "code": "HEI",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.105977,
+      "price": 0.105817,
       "returns": {
-        "1a": 1.66,
-        "6a": 7.42,
-        "1y": 30.84,
-        "3y": 138.04,
-        "5y": 429.78
+        "1a": 1.5,
+        "6a": 7.51,
+        "1y": 31.06,
+        "3y": 137.68,
+        "5y": 427.87
       }
     },
     "HEK": {
       "code": "HEK",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.140037,
+      "price": 0.139594,
       "returns": {
-        "1a": 0.78,
-        "6a": 7.49,
-        "1y": 25.97,
-        "3y": 144.62,
-        "5y": 496.84
+        "1a": 0.46,
+        "6a": 7.69,
+        "1y": 25.4,
+        "3y": 143.85,
+        "5y": 492.28
       }
     },
     "HEL": {
       "code": "HEL",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.118443,
+      "price": 0.118567,
       "returns": {
-        "1a": 2.39,
+        "1a": 2.5,
         "6a": 19.86,
-        "1y": 45.15,
-        "3y": 258.36,
-        "5y": 485.11
+        "1y": 45.12,
+        "3y": 258.74,
+        "5y": 485.46
       }
     },
     "HEP": {
       "code": "HEP",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.167753,
+      "price": 0.167928,
       "returns": {
-        "1a": 2.59,
+        "1a": 2.7,
         "6a": 20.08,
-        "1y": 44.72,
-        "3y": 260.7,
-        "5y": 453.07
+        "1y": 44.7,
+        "3y": 261.07,
+        "5y": 453.47
       }
     },
     "HER": {
       "code": "HER",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.153258,
+      "price": 0.15253,
       "returns": {
-        "1a": 0.75,
-        "6a": -3.01,
-        "1y": 20.81,
-        "3y": 127.65,
-        "5y": 382.38
+        "1a": 0.27,
+        "6a": -3.23,
+        "1y": 21.0,
+        "3y": 126.57,
+        "5y": 378.84
       }
     },
     "HES": {
       "code": "HES",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.586363,
+      "price": 0.575451,
       "returns": {
-        "1a": -3.39,
-        "6a": -24.8,
-        "1y": -11.7,
-        "3y": 78.5,
-        "5y": 971.75
+        "1a": -5.19,
+        "6a": -25.05,
+        "1y": -12.86,
+        "3y": 75.18,
+        "5y": 940.13
       }
     },
     "HET": {
       "code": "HET",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.104283,
+      "price": 0.103804,
       "returns": {
-        "1a": -0.26,
-        "6a": -0.72,
-        "1y": 17.89,
-        "3y": 113.73,
-        "5y": 430.41
+        "1a": -0.72,
+        "6a": -0.28,
+        "1y": 17.15,
+        "3y": 112.74,
+        "5y": 423.02
       }
     },
     "HFS": {
       "code": "HFS",
       "name": "ALLIANZ HAYAT VE EMEKLİLİK A.Ş. HSBC FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.013134,
+      "price": 0.013017,
       "returns": {
-        "1a": 2.09,
-        "6a": -5.07,
-        "1y": 19.33,
+        "1a": 1.18,
+        "6a": -4.96,
+        "1y": 17.77,
         "3y": null,
         "5y": null
       }
@@ -3135,59 +3135,59 @@
     "HHB": {
       "code": "HHB",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BIST-30 DIŞI ŞİRKETLER HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.211698,
+      "price": 0.207877,
       "returns": {
-        "1a": -3.38,
-        "6a": -25.42,
-        "1y": -15.38,
-        "3y": 43.49,
-        "5y": 470.25
+        "1a": -5.12,
+        "6a": -25.74,
+        "1y": -16.68,
+        "3y": 40.9,
+        "5y": 453.6
       }
     },
     "HHM": {
       "code": "HHM",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.35813,
+      "price": 0.347323,
       "returns": {
-        "1a": 4.24,
-        "6a": -21.54,
-        "1y": 9.07,
-        "3y": 83.59,
-        "5y": 558.73
+        "1a": 1.09,
+        "6a": -21.4,
+        "1y": 6.2,
+        "3y": 78.05,
+        "5y": 536.02
       }
     },
     "HHY": {
       "code": "HHY",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.12856,
+      "price": 0.129092,
       "returns": {
-        "1a": -1.2,
-        "6a": -0.91,
-        "1y": 7.6,
-        "3y": 105.16,
-        "5y": 505.76
+        "1a": -0.79,
+        "6a": -0.02,
+        "1y": 7.15,
+        "3y": 106.01,
+        "5y": 514.02
       }
     },
     "HS1": {
       "code": "HS1",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.282578,
+      "price": 0.282871,
       "returns": {
-        "1a": 0.52,
-        "6a": 13.78,
-        "1y": 28.71,
-        "3y": 146.49,
-        "5y": 417.78
+        "1a": 0.63,
+        "6a": 14.07,
+        "1y": 28.46,
+        "3y": 146.74,
+        "5y": 416.85
       }
     },
     "HSR": {
       "code": "HSR",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.009885,
+      "price": 0.009696,
       "returns": {
-        "1a": -3.26,
-        "6a": -23.47,
-        "1y": -9.04,
+        "1a": -5.11,
+        "6a": -23.79,
+        "1y": -10.24,
         "3y": null,
         "5y": null
       }
@@ -3195,251 +3195,251 @@
     "IEA": {
       "code": "IEA",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.558541,
+      "price": 0.559345,
       "returns": {
-        "1a": 0.67,
-        "6a": 7.58,
-        "1y": 19.25,
-        "3y": 112.64,
-        "5y": 367.5
+        "1a": 0.82,
+        "6a": 7.91,
+        "1y": 19.19,
+        "3y": 112.95,
+        "5y": 366.7
       }
     },
     "IEB": {
       "code": "IEB",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.329551,
+      "price": 0.328097,
       "returns": {
-        "1a": -0.39,
-        "6a": 3.85,
-        "1y": 21.67,
-        "3y": 138.01,
-        "5y": 469.49
+        "1a": -0.83,
+        "6a": 3.94,
+        "1y": 21.04,
+        "3y": 136.96,
+        "5y": 464.67
       }
     },
     "IEE": {
       "code": "IEE",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.780198,
+      "price": 0.775609,
       "returns": {
-        "1a": 0.33,
-        "6a": -1.44,
-        "1y": 16.07,
-        "3y": 107.77,
-        "5y": 576.28
+        "1a": -0.26,
+        "6a": -1.29,
+        "1y": 15.43,
+        "3y": 106.55,
+        "5y": 569.04
       }
     },
     "IEF": {
       "code": "IEF",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.504926,
+      "price": 0.498716,
       "returns": {
-        "1a": 0.63,
-        "6a": -6.2,
-        "1y": 12.01,
-        "3y": 96.13,
-        "5y": 633.7
+        "1a": -0.6,
+        "6a": -6.54,
+        "1y": 10.55,
+        "3y": 93.72,
+        "5y": 619.37
       }
     },
     "IEG": {
       "code": "IEG",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.33216,
+      "price": 0.332304,
       "returns": {
-        "1a": 0.96,
-        "6a": 11.78,
-        "1y": 25.92,
-        "3y": 125.95,
-        "5y": 337.43
+        "1a": 1.0,
+        "6a": 12.11,
+        "1y": 25.34,
+        "3y": 126.04,
+        "5y": 336.21
       }
     },
     "IEH": {
       "code": "IEH",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 2.055779,
+      "price": 2.02011,
       "returns": {
-        "1a": -0.04,
-        "6a": -15.96,
-        "1y": 0.92,
-        "3y": 71.26,
-        "5y": 771.14
+        "1a": -1.77,
+        "6a": -16.44,
+        "1y": -0.77,
+        "3y": 68.29,
+        "5y": 747.29
       }
     },
     "IEK": {
       "code": "IEK",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.936226,
+      "price": 0.929479,
       "returns": {
-        "1a": 0.92,
-        "6a": -0.23,
-        "1y": 21.09,
-        "3y": 124.2,
-        "5y": 424.53
+        "1a": 0.2,
+        "6a": -0.32,
+        "1y": 20.19,
+        "3y": 122.59,
+        "5y": 419.03
       }
     },
     "IER": {
       "code": "IER",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.474824,
+      "price": 0.475307,
       "returns": {
-        "1a": 2.6,
-        "6a": 19.9,
-        "1y": 45.33,
-        "3y": 262.7,
-        "5y": 455.8
+        "1a": 2.71,
+        "6a": 19.89,
+        "1y": 45.2,
+        "3y": 263.07,
+        "5y": 456.09
       }
     },
     "IGE": {
       "code": "IGE",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.114781,
+      "price": 0.114152,
       "returns": {
-        "1a": -0.06,
-        "6a": 0.29,
-        "1y": 18.25,
-        "3y": 110.03,
-        "5y": 436.13
+        "1a": -0.61,
+        "6a": 0.31,
+        "1y": 17.37,
+        "3y": 108.88,
+        "5y": 429.0
       }
     },
     "KEA": {
       "code": "KEA",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.119863,
+      "price": 0.119562,
       "returns": {
-        "1a": 1.95,
-        "6a": 0.26,
-        "1y": 29.12,
-        "3y": 143.61,
-        "5y": 360.18
+        "1a": 1.69,
+        "6a": 0.2,
+        "1y": 29.45,
+        "3y": 143.0,
+        "5y": 358.48
       }
     },
     "KEB": {
       "code": "KEB",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.158347,
+      "price": 0.158235,
       "returns": {
-        "1a": 1.94,
-        "6a": 8.54,
-        "1y": 36.07,
-        "3y": 156.92,
-        "5y": 468.14
+        "1a": 1.87,
+        "6a": 8.74,
+        "1y": 35.96,
+        "3y": 156.74,
+        "5y": 465.85
       }
     },
     "KED": {
       "code": "KED",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. GENÇLERE YÖNELIK ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.168893,
+      "price": 0.167782,
       "returns": {
-        "1a": 0.49,
-        "6a": -1.17,
-        "1y": 28.11,
-        "3y": 141.94,
-        "5y": 697.27
+        "1a": -0.17,
+        "6a": -1.28,
+        "1y": 27.11,
+        "3y": 140.34,
+        "5y": 688.26
       }
     },
     "KEF": {
       "code": "KEF",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.657479,
+      "price": 0.650422,
       "returns": {
-        "1a": 1.94,
-        "6a": -3.91,
-        "1y": 0.14,
-        "3y": 210.28,
-        "5y": 670.55
+        "1a": 0.84,
+        "6a": -3.18,
+        "1y": -2.9,
+        "3y": 206.95,
+        "5y": 659.43
       }
     },
     "KEG": {
       "code": "KEG",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. DENGELİ KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.240305,
+      "price": 0.237781,
       "returns": {
-        "1a": -2.65,
-        "6a": -11.2,
-        "1y": 4.96,
-        "3y": 97.75,
-        "5y": 483.89
+        "1a": -3.67,
+        "6a": -11.73,
+        "1y": 3.8,
+        "3y": 95.67,
+        "5y": 475.5
       }
     },
     "KEH": {
       "code": "KEH",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.494942,
+      "price": 0.488093,
       "returns": {
-        "1a": -0.89,
-        "6a": -13.68,
-        "1y": 24.9,
-        "3y": 106.42,
-        "5y": 638.05
+        "1a": -2.27,
+        "6a": -13.95,
+        "1y": 23.61,
+        "3y": 103.57,
+        "5y": 622.57
       }
     },
     "KEK": {
       "code": "KEK",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KATILIM DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.287783,
+      "price": 0.285327,
       "returns": {
-        "1a": -0.27,
-        "6a": -4.55,
-        "1y": 18.56,
-        "3y": 151.19,
-        "5y": 701.36
+        "1a": -1.12,
+        "6a": -4.44,
+        "1y": 17.15,
+        "3y": 149.05,
+        "5y": 693.41
       }
     },
     "KES": {
       "code": "KES",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. AGRESİF KATILIM DEĞİŞKEN (DÖVİZ) EMEKLİLİK YATIRIM FONU",
-      "price": 0.221995,
+      "price": 0.22212,
       "returns": {
-        "1a": 1.78,
-        "6a": 9.05,
-        "1y": 18.97,
-        "3y": 95.52,
-        "5y": 343.33
+        "1a": 1.83,
+        "6a": 9.13,
+        "1y": 18.82,
+        "3y": 95.63,
+        "5y": 343.76
       }
     },
     "KET": {
       "code": "KET",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.290774,
+      "price": 0.289231,
       "returns": {
-        "1a": 1.07,
-        "6a": 2.13,
-        "1y": 33.13,
-        "3y": 191.27,
-        "5y": 929.87
+        "1a": 0.53,
+        "6a": 1.79,
+        "1y": 32.42,
+        "3y": 189.72,
+        "5y": 921.84
       }
     },
     "KEY": {
       "code": "KEY",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.111648,
+      "price": 0.111761,
       "returns": {
-        "1a": 2.82,
-        "6a": 20.64,
+        "1a": 2.92,
+        "6a": 20.63,
         "1y": 45.24,
-        "3y": 240.57,
-        "5y": 443.19
+        "3y": 240.91,
+        "5y": 443.48
       }
     },
     "KEZ": {
       "code": "KEZ",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.480344,
+      "price": 0.477153,
       "returns": {
-        "1a": 0.42,
-        "6a": -7.98,
-        "1y": 34.36,
-        "3y": 165.61,
-        "5y": 986.6
+        "1a": -0.25,
+        "6a": -8.06,
+        "1y": 33.84,
+        "3y": 163.85,
+        "5y": 971.75
       }
     },
     "KFE": {
       "code": "KFE",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KUVEYT TÜRK KATILIM FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.016607,
+      "price": 0.016465,
       "returns": {
-        "1a": 2.23,
-        "6a": 2.02,
-        "1y": 27.38,
+        "1a": 1.36,
+        "6a": 2.06,
+        "1y": 26.24,
         "3y": null,
         "5y": null
       }
@@ -3447,11 +3447,11 @@
     "KGC": {
       "code": "KGC",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. GÜMÜŞ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.011701,
+      "price": 0.011384,
       "returns": {
-        "1a": 2.14,
-        "6a": -26.15,
-        "1y": -19.74,
+        "1a": -0.63,
+        "6a": -25.74,
+        "1y": -24.11,
         "3y": null,
         "5y": null
       }
@@ -3459,10 +3459,10 @@
     "KHL": {
       "code": "KHL",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.008911,
+      "price": 0.008754,
       "returns": {
-        "1a": -2.7,
-        "6a": -21.08,
+        "1a": -4.41,
+        "6a": -22.25,
         "1y": null,
         "3y": null,
         "5y": null
@@ -3471,34 +3471,34 @@
     "KJM": {
       "code": "KJM",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KIYMETLİ MADENLER KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.105709,
+      "price": 0.103913,
       "returns": {
-        "1a": 1.79,
-        "6a": -14.28,
-        "1y": -9.11,
-        "3y": 202.8,
-        "5y": 597.38
+        "1a": 0.06,
+        "6a": -13.5,
+        "1y": -12.83,
+        "3y": 197.65,
+        "5y": 580.46
       }
     },
     "KKS": {
       "code": "KKS",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.060363,
+      "price": 0.060418,
       "returns": {
-        "1a": 2.59,
-        "6a": 11.86,
-        "1y": 34.47,
-        "3y": 164.7,
-        "5y": 307.67
+        "1a": 2.68,
+        "6a": 11.84,
+        "1y": 34.46,
+        "3y": 164.94,
+        "5y": 307.62
       }
     },
     "KKV": {
       "code": "KKV",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KISA VADELİ KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.027412,
+      "price": 0.027439,
       "returns": {
-        "1a": 2.71,
-        "6a": 18.82,
+        "1a": 2.81,
+        "6a": 18.81,
         "1y": 41.1,
         "3y": null,
         "5y": null
@@ -3507,21 +3507,21 @@
     "KLT": {
       "code": "KLT",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. TEMETTÜ ÖDEYEN ŞİRKETLER KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.027129,
+      "price": 0.026787,
       "returns": {
-        "1a": -1.22,
-        "6a": -20.29,
-        "1y": 10.29,
-        "3y": 75.29,
+        "1a": -2.46,
+        "6a": -21.03,
+        "1y": 9.45,
+        "3y": 73.08,
         "5y": null
       }
     },
     "KLV": {
       "code": "KLV",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. KATILIM KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.009833,
+      "price": 0.009787,
       "returns": {
-        "1a": 4.09,
+        "1a": 3.6,
         "6a": null,
         "1y": null,
         "3y": null,
@@ -3531,11 +3531,11 @@
     "KML": {
       "code": "KML",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. KIYMETLİ MADENLER EMEKLİLİK YATIRIM FONU",
-      "price": 0.015164,
+      "price": 0.015057,
       "returns": {
-        "1a": 1.33,
-        "6a": -18.5,
-        "1y": -10.06,
+        "1a": 0.61,
+        "6a": -18.34,
+        "1y": -13.3,
         "3y": null,
         "5y": null
       }
@@ -3543,10 +3543,10 @@
     "KMP": {
       "code": "KMP",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. KIYMETLİ MADENLER EMEKLİLİK YATIRIM FONU",
-      "price": 0.008078,
+      "price": 0.008002,
       "returns": {
-        "1a": 0.92,
-        "6a": -12.69,
+        "1a": -0.02,
+        "6a": -10.8,
         "1y": null,
         "3y": null,
         "5y": null
@@ -3555,47 +3555,47 @@
     "KOA": {
       "code": "KOA",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.11348,
+      "price": 0.113242,
       "returns": {
-        "1a": 0.86,
-        "6a": 8.14,
-        "1y": 25.4,
-        "3y": 145.9,
-        "5y": 504.23
+        "1a": 0.65,
+        "6a": 8.26,
+        "1y": 25.63,
+        "3y": 145.38,
+        "5y": 501.26
       }
     },
     "KOE": {
       "code": "KOE",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. KOÇ HOLDİNG EMEKLİ VAKFI BİRİNCİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.101482,
+      "price": 0.101299,
       "returns": {
-        "1a": 1.97,
-        "6a": 12.19,
-        "1y": 36.12,
-        "3y": 174.97,
-        "5y": 368.0
+        "1a": 1.78,
+        "6a": 12.17,
+        "1y": 35.79,
+        "3y": 174.48,
+        "5y": 367.12
       }
     },
     "KOS": {
       "code": "KOS",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.10406,
+      "price": 0.103988,
       "returns": {
-        "1a": 1.63,
-        "6a": 7.65,
-        "1y": 30.15,
-        "3y": 137.1,
-        "5y": 423.1
+        "1a": 1.56,
+        "6a": 7.85,
+        "1y": 30.61,
+        "3y": 136.94,
+        "5y": 421.64
       }
     },
     "KRM": {
       "code": "KRM",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM KARMA EMEKLİLİK YATIRIM FONU",
-      "price": 0.021742,
+      "price": 0.021556,
       "returns": {
-        "1a": 2.08,
-        "6a": 0.59,
-        "1y": 30.73,
+        "1a": 1.21,
+        "6a": 0.79,
+        "1y": 29.48,
         "3y": null,
         "5y": null
       }
@@ -3603,10 +3603,10 @@
     "KRU": {
       "code": "KRU",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.013085,
+      "price": 0.013098,
       "returns": {
-        "1a": 2.92,
-        "6a": 20.1,
+        "1a": 3.02,
+        "6a": 20.09,
         "1y": null,
         "3y": null,
         "5y": null
@@ -3615,11 +3615,11 @@
     "KSH": {
       "code": "KSH",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. TEKNOLOJİ SEKTÖRÜ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.012116,
+      "price": 0.01177,
       "returns": {
-        "1a": 2.21,
-        "6a": -28.22,
-        "1y": 5.5,
+        "1a": -0.71,
+        "6a": -29.82,
+        "1y": 2.99,
         "3y": null,
         "5y": null
       }
@@ -3627,11 +3627,11 @@
     "KSU": {
       "code": "KSU",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. SÜRDÜRÜLEBİLİRLİK KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.019253,
+      "price": 0.019031,
       "returns": {
-        "1a": 3.07,
-        "6a": -0.54,
-        "1y": 33.46,
+        "1a": 1.88,
+        "6a": -0.72,
+        "1y": 30.76,
         "3y": null,
         "5y": null
       }
@@ -3639,23 +3639,23 @@
     "KTZ": {
       "code": "KTZ",
       "name": "KATILIM EMEKLİLİK VE HAYAT A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.102395,
+      "price": 0.102289,
       "returns": {
-        "1a": 1.79,
-        "6a": 4.3,
-        "1y": 24.13,
-        "3y": 122.61,
-        "5y": 368.56
+        "1a": 1.68,
+        "6a": 4.33,
+        "1y": 24.36,
+        "3y": 122.38,
+        "5y": 367.63
       }
     },
     "MDD": {
       "code": "MDD",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş.MERKEZİ ALACAĞIN DEVRİ DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.018698,
+      "price": 0.018545,
       "returns": {
-        "1a": 0.17,
+        "1a": -0.65,
         "6a": -4.17,
-        "1y": 14.51,
+        "1y": 14.0,
         "3y": null,
         "5y": null
       }
@@ -3663,11 +3663,11 @@
     "MDE": {
       "code": "MDE",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. MERKEZİ ALACAĞIN DEVRİ TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.017,
+      "price": 0.016994,
       "returns": {
-        "1a": 1.53,
-        "6a": 3.79,
-        "1y": 22.54,
+        "1a": 1.49,
+        "6a": 4.02,
+        "1y": 22.67,
         "3y": null,
         "5y": null
       }
@@ -3675,11 +3675,11 @@
     "MDK": {
       "code": "MDK",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. MERKEZİ ALACAĞIN DEVRİ MUHAFAZAKAR KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.019771,
+      "price": 0.019791,
       "returns": {
-        "1a": 2.71,
-        "6a": 18.65,
-        "1y": 42.34,
+        "1a": 2.82,
+        "6a": 18.66,
+        "1y": 42.35,
         "3y": null,
         "5y": null
       }
@@ -3687,23 +3687,23 @@
     "MEA": {
       "code": "MEA",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.209709,
+      "price": 0.207685,
       "returns": {
-        "1a": 2.19,
-        "6a": -3.44,
-        "1y": 1.98,
-        "3y": 220.36,
-        "5y": 695.35
+        "1a": 1.21,
+        "6a": -2.58,
+        "1y": -0.93,
+        "3y": 217.27,
+        "5y": 684.69
       }
     },
     "MEB": {
       "code": "MEB",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.013479,
+      "price": 0.013486,
       "returns": {
-        "1a": 0.69,
-        "6a": 14.22,
-        "1y": 28.92,
+        "1a": 0.74,
+        "6a": 14.43,
+        "1y": 28.63,
         "3y": null,
         "5y": null
       }
@@ -3711,346 +3711,346 @@
     "MEV": {
       "code": "MEV",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş.TEKNOLOJİ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.026282,
+      "price": 0.026074,
       "returns": {
-        "1a": 3.14,
-        "6a": -19.97,
-        "1y": 18.43,
-        "3y": 124.98,
+        "1a": 2.32,
+        "6a": -19.11,
+        "1y": 17.83,
+        "3y": 123.2,
         "5y": null
       }
     },
     "MEY": {
       "code": "MEY",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. SÜRDÜRÜLEBİLİRLİK FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.025391,
+      "price": 0.025324,
       "returns": {
-        "1a": 0.4,
-        "6a": -1.96,
-        "1y": 18.94,
-        "3y": 124.66,
+        "1a": 0.13,
+        "6a": -0.84,
+        "1y": 18.69,
+        "3y": 124.07,
         "5y": null
       }
     },
     "MHA": {
       "code": "MHA",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.124592,
+      "price": 0.123972,
       "returns": {
-        "1a": 0.64,
-        "6a": -2.07,
-        "1y": 22.77,
-        "3y": 128.93,
-        "5y": 385.25
+        "1a": 0.14,
+        "6a": -2.19,
+        "1y": 23.09,
+        "3y": 127.79,
+        "5y": 381.5
       }
     },
     "MHB": {
       "code": "MHB",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.115346,
+      "price": 0.115463,
       "returns": {
-        "1a": 2.4,
-        "6a": 20.29,
-        "1y": 46.08,
-        "3y": 255.4,
-        "5y": 467.68
+        "1a": 2.51,
+        "6a": 20.28,
+        "1y": 46.06,
+        "3y": 255.76,
+        "5y": 468.14
       }
     },
     "MHC": {
       "code": "MHC",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.102149,
+      "price": 0.102259,
       "returns": {
-        "1a": 2.94,
-        "6a": 20.51,
-        "1y": 45.52,
-        "3y": 239.55,
-        "5y": 442.25
+        "1a": 3.05,
+        "6a": 20.5,
+        "1y": 45.53,
+        "3y": 239.91,
+        "5y": 442.6
       }
     },
     "MHD": {
       "code": "MHD",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI (ABD DOLARI 0-5 YIL VADELİ) EMEKLİLİK YATIRIM FONU",
-      "price": 0.443963,
+      "price": 0.444374,
       "returns": {
-        "1a": 1.78,
-        "6a": 10.61,
-        "1y": 21.31,
-        "3y": 98.77,
-        "5y": 387.48
+        "1a": 1.87,
+        "6a": 10.77,
+        "1y": 21.13,
+        "3y": 98.95,
+        "5y": 386.03
       }
     },
     "MHE": {
       "code": "MHE",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.242642,
+      "price": 0.242688,
       "returns": {
-        "1a": 1.27,
-        "6a": 14.45,
-        "1y": 30.73,
-        "3y": 132.64,
-        "5y": 546.53
+        "1a": 1.29,
+        "6a": 14.3,
+        "1y": 30.66,
+        "3y": 132.68,
+        "5y": 543.44
       }
     },
     "MHG": {
       "code": "MHG",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. BORÇLANMA ARAÇLARI GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.131965,
+      "price": 0.131998,
       "returns": {
-        "1a": 0.33,
-        "6a": 11.78,
-        "1y": 25.77,
-        "3y": 167.74,
-        "5y": 420.1
+        "1a": 0.36,
+        "6a": 12.02,
+        "1y": 25.43,
+        "3y": 167.8,
+        "5y": 419.64
       }
     },
     "MHH": {
       "code": "MHH",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.484854,
+      "price": 0.476378,
       "returns": {
-        "1a": -1.6,
-        "6a": -13.87,
-        "1y": 3.63,
-        "3y": 80.92,
-        "5y": 806.34
+        "1a": -3.32,
+        "6a": -14.2,
+        "1y": 2.09,
+        "3y": 77.76,
+        "5y": 780.19
       }
     },
     "MHI": {
       "code": "MHI",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.091349,
+      "price": 0.091095,
       "returns": {
-        "1a": 0.84,
-        "6a": 4.47,
-        "1y": 26.56,
-        "3y": 128.42,
-        "5y": 424.42
+        "1a": 0.56,
+        "6a": 4.45,
+        "1y": 26.89,
+        "3y": 127.79,
+        "5y": 421.97
       }
     },
     "MHK": {
       "code": "MHK",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.120281,
+      "price": 0.119845,
       "returns": {
-        "1a": 0.05,
-        "6a": 6.53,
-        "1y": 20.38,
-        "3y": 117.12,
-        "5y": 377.87
+        "1a": -0.32,
+        "6a": 6.7,
+        "1y": 19.85,
+        "3y": 116.33,
+        "5y": 373.32
       }
     },
     "MHL": {
       "code": "MHL",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.192334,
+      "price": 0.192515,
       "returns": {
-        "1a": 2.52,
-        "6a": 20.09,
-        "1y": 45.83,
-        "3y": 267.13,
-        "5y": 474.13
+        "1a": 2.61,
+        "6a": 20.07,
+        "1y": 45.79,
+        "3y": 267.48,
+        "5y": 474.84
       }
     },
     "MHM": {
       "code": "MHM",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.165171,
+      "price": 0.165217,
       "returns": {
-        "1a": 1.82,
-        "6a": 17.32,
-        "1y": 42.13,
-        "3y": 245.7,
-        "5y": 802.62
+        "1a": 1.84,
+        "6a": 17.38,
+        "1y": 41.98,
+        "3y": 245.79,
+        "5y": 802.58
       }
     },
     "MHN": {
       "code": "MHN",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.144596,
+      "price": 0.143359,
       "returns": {
-        "1a": 0.33,
-        "6a": 0.96,
-        "1y": 24.86,
-        "3y": 157.8,
-        "5y": 722.46
+        "1a": -0.53,
+        "6a": 0.92,
+        "1y": 23.6,
+        "3y": 155.6,
+        "5y": 710.9
       }
     },
     "MHO": {
       "code": "MHO",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS ATAK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.170047,
+      "price": 0.168224,
       "returns": {
-        "1a": -0.16,
-        "6a": -2.01,
-        "1y": 20.3,
-        "3y": 161.49,
-        "5y": 865.02
+        "1a": -1.23,
+        "6a": -2.12,
+        "1y": 19.18,
+        "3y": 158.68,
+        "5y": 846.46
       }
     },
     "MHR": {
       "code": "MHR",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.185739,
+      "price": 0.182906,
       "returns": {
-        "1a": -0.91,
-        "6a": -8.98,
-        "1y": 10.58,
-        "3y": 113.73,
-        "5y": 977.75
+        "1a": -2.42,
+        "6a": -9.14,
+        "1y": 9.17,
+        "3y": 110.47,
+        "5y": 949.56
       }
     },
     "MHS": {
       "code": "MHS",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.156551,
+      "price": 0.156093,
       "returns": {
-        "1a": 1.3,
-        "6a": 6.49,
-        "1y": 29.29,
-        "3y": 157.95,
-        "5y": 520.37
+        "1a": 1.01,
+        "6a": 6.47,
+        "1y": 29.0,
+        "3y": 157.2,
+        "5y": 516.55
       }
     },
     "MHT": {
       "code": "MHT",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.100398,
+      "price": 0.099679,
       "returns": {
-        "1a": -0.59,
-        "6a": -1.21,
-        "1y": 13.98,
-        "3y": 106.51,
-        "5y": 387.61
+        "1a": -1.3,
+        "6a": -1.09,
+        "1y": 13.0,
+        "3y": 105.03,
+        "5y": 379.78
       }
     },
     "MHU": {
       "code": "MHU",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.166358,
+      "price": 0.164749,
       "returns": {
-        "1a": -0.48,
-        "6a": -6.45,
-        "1y": 18.46,
-        "3y": 153.65,
-        "5y": 763.75
+        "1a": -1.44,
+        "6a": -6.62,
+        "1y": 17.67,
+        "3y": 151.2,
+        "5y": 751.37
       }
     },
     "MHV": {
       "code": "MHV",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.188647,
+      "price": 0.186639,
       "returns": {
-        "1a": -0.86,
-        "6a": -9.41,
-        "1y": 16.06,
-        "3y": 142.07,
-        "5y": 811.25
+        "1a": -1.92,
+        "6a": -9.57,
+        "1y": 15.24,
+        "3y": 139.49,
+        "5y": 795.37
       }
     },
     "MHY": {
       "code": "MHY",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. DENGELİ DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.286853,
+      "price": 0.284502,
       "returns": {
-        "1a": -0.2,
-        "6a": -3.86,
-        "1y": 15.57,
-        "3y": 137.66,
-        "5y": 584.53
+        "1a": -1.02,
+        "6a": -3.93,
+        "1y": 15.08,
+        "3y": 135.71,
+        "5y": 575.58
       }
     },
     "MHZ": {
       "code": "MHZ",
       "name": "METLİFE EMEKLİLİK VE HAYAT A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.100214,
+      "price": 0.099772,
       "returns": {
-        "1a": 0.13,
-        "6a": 4.97,
-        "1y": 17.35,
-        "3y": 122.19,
-        "5y": 451.81
+        "1a": -0.31,
+        "6a": 4.92,
+        "1y": 17.55,
+        "3y": 121.21,
+        "5y": 447.99
       }
     },
     "MZL": {
       "code": "MZL",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. İKİNCİ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.076095,
+      "price": 0.075556,
       "returns": {
-        "1a": 2.12,
-        "6a": 0.97,
-        "1y": 20.87,
-        "3y": 163.6,
-        "5y": 478.85
+        "1a": 1.4,
+        "6a": 1.26,
+        "1y": 19.42,
+        "3y": 161.73,
+        "5y": 472.78
       }
     },
     "MZN": {
       "code": "MZN",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. BİRİNCİ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.070162,
+      "price": 0.069768,
       "returns": {
-        "1a": 2.33,
-        "6a": 5.06,
-        "1y": 23.94,
-        "3y": 180.49,
-        "5y": 459.86
+        "1a": 1.75,
+        "6a": 5.25,
+        "1y": 22.7,
+        "3y": 178.92,
+        "5y": 455.08
       }
     },
     "MZP": {
       "code": "MZP",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. ÜÇÜNCÜ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.084836,
+      "price": 0.084042,
       "returns": {
-        "1a": 1.92,
-        "6a": -2.95,
-        "1y": 17.22,
-        "3y": 150.35,
-        "5y": 504.33
+        "1a": 0.97,
+        "6a": -2.64,
+        "1y": 15.61,
+        "3y": 148.01,
+        "5y": 495.75
       }
     },
     "NHA": {
       "code": "NHA",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. ALTIN EMEKLİLİK YATIRIM FONU",
-      "price": 0.40797,
+      "price": 0.403638,
       "returns": {
-        "1a": 2.07,
-        "6a": -4.32,
-        "1y": 0.67,
-        "3y": 212.43,
-        "5y": 677.46
+        "1a": 0.99,
+        "6a": -3.56,
+        "1y": -2.15,
+        "3y": 209.11,
+        "5y": 666.5
       }
     },
     "NHM": {
       "code": "NHM",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.115973,
+      "price": 0.116098,
       "returns": {
-        "1a": 1.71,
-        "6a": 9.58,
-        "1y": 33.14,
-        "3y": 190.6,
-        "5y": 453.39
+        "1a": 1.82,
+        "6a": 9.66,
+        "1y": 33.81,
+        "3y": 190.91,
+        "5y": 453.69
       }
     },
     "NHN": {
       "code": "NHN",
       "name": "ZURICH YAŞAM VE EMEKLİLİK A.Ş. İKİNCİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.339262,
+      "price": 0.33443,
       "returns": {
-        "1a": 4.17,
-        "6a": -8.69,
-        "1y": 9.57,
-        "3y": 185.24,
-        "5y": 1273.36
+        "1a": 2.69,
+        "6a": -7.47,
+        "1y": 6.44,
+        "3y": 181.17,
+        "5y": 1239.97
       }
     },
     "NZA": {
       "code": "NZA",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.00936,
+      "price": 0.009272,
       "returns": {
-        "1a": 2.26,
-        "6a": -2.9,
+        "1a": 1.3,
+        "6a": -1.93,
         "1y": null,
         "3y": null,
         "5y": null
@@ -4059,59 +4059,59 @@
     "PRC": {
       "code": "PRC",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.103957,
+      "price": 0.104059,
       "returns": {
-        "1a": 2.9,
-        "6a": 20.5,
+        "1a": 3.0,
+        "6a": 20.49,
         "1y": 45.17,
-        "3y": 243.27,
-        "5y": 446.83
+        "3y": 243.61,
+        "5y": 446.99
       }
     },
     "PRS": {
       "code": "PRS",
       "name": "BNP PARİBAS CARDİF EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.116038,
+      "price": 0.11616,
       "returns": {
-        "1a": 2.54,
-        "6a": 19.95,
-        "1y": 46.58,
-        "3y": 258.37,
-        "5y": 473.28
+        "1a": 2.65,
+        "6a": 19.94,
+        "1y": 46.56,
+        "3y": 258.75,
+        "5y": 473.63
       }
     },
     "RZM": {
       "code": "RZM",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.049869,
+      "price": 0.049749,
       "returns": {
-        "1a": 2.21,
-        "6a": 12.57,
-        "1y": 38.76,
-        "3y": 169.31,
+        "1a": 1.97,
+        "6a": 12.63,
+        "1y": 38.35,
+        "3y": 168.67,
         "5y": null
       }
     },
     "RZN": {
       "code": "RZN",
       "name": "AXA HAYAT VE EMEKLİLİK A.Ş. FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.05564,
+      "price": 0.055325,
       "returns": {
-        "1a": 0.86,
-        "6a": 8.87,
-        "1y": 21.69,
-        "3y": 174.56,
+        "1a": 0.29,
+        "6a": 6.31,
+        "1y": 20.77,
+        "3y": 173.01,
         "5y": null
       }
     },
     "SBA": {
       "code": "SBA",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. SABANCI TOPLULUĞU ŞİRKETLERİ ENDEKSİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.01158,
+      "price": 0.011357,
       "returns": {
-        "1a": -3.64,
-        "6a": -18.73,
-        "1y": -2.63,
+        "1a": -5.49,
+        "6a": -18.76,
+        "1y": -4.17,
         "3y": null,
         "5y": null
       }
@@ -4119,10 +4119,10 @@
     "SSH": {
       "code": "SSH",
       "name": "HDI FİBA EMEKLİLİK VE HAYAT A.Ş. SANAYİ ŞİRKETLERİ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.007769,
+      "price": 0.007616,
       "returns": {
-        "1a": -1.86,
-        "6a": -22.77,
+        "1a": -3.79,
+        "6a": -22.7,
         "1y": null,
         "3y": null,
         "5y": null
@@ -4131,23 +4131,23 @@
     "TBJ": {
       "code": "TBJ",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.060024,
+      "price": 0.058245,
       "returns": {
-        "1a": 3.71,
-        "6a": -21.86,
-        "1y": 1.23,
-        "3y": 92.05,
-        "5y": 472.04
+        "1a": 0.64,
+        "6a": -22.76,
+        "1y": -1.52,
+        "3y": 86.36,
+        "5y": 456.52
       }
     },
     "THE": {
       "code": "THE",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. TARIM VE GIDA FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.013429,
+      "price": 0.013412,
       "returns": {
-        "1a": 1.27,
-        "6a": 5.0,
-        "1y": 19.21,
+        "1a": 1.15,
+        "6a": 5.09,
+        "1y": 18.63,
         "3y": null,
         "5y": null
       }
@@ -4155,11 +4155,11 @@
     "THK": {
       "code": "THK",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.017831,
+      "price": 0.017848,
       "returns": {
-        "1a": 0.33,
+        "1a": 0.42,
         "6a": 13.83,
-        "1y": 37.85,
+        "1y": 37.83,
         "3y": null,
         "5y": null
       }
@@ -4167,47 +4167,47 @@
     "TJY": {
       "code": "TJY",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. ÜÇÜNCÜ YAŞAM DÖNGÜSÜ EMEKLİLİK YATIRIM FONU",
-      "price": 0.057627,
+      "price": 0.057506,
       "returns": {
-        "1a": 0.94,
-        "6a": 11.8,
-        "1y": 31.19,
-        "3y": 226.87,
-        "5y": 473.69
+        "1a": 0.73,
+        "6a": 11.67,
+        "1y": 30.76,
+        "3y": 226.18,
+        "5y": 472.31
       }
     },
     "TKV": {
       "code": "TKV",
       "name": "BEREKET EMEKLİLİK VE HAYAT A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.110383,
+      "price": 0.110491,
       "returns": {
-        "1a": 2.91,
-        "6a": 20.15,
-        "1y": 45.3,
-        "3y": 243.74,
-        "5y": 454.38
+        "1a": 3.01,
+        "6a": 20.14,
+        "1y": 45.29,
+        "3y": 244.08,
+        "5y": 454.67
       }
     },
     "TML": {
       "code": "TML",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BİRİNCİ YAŞAM DÖNGÜSÜ EMEKLİLİK YATIRIM FONU",
-      "price": 0.044284,
+      "price": 0.043749,
       "returns": {
-        "1a": -5.42,
-        "6a": -9.5,
-        "1y": 1.24,
-        "3y": 121.22,
-        "5y": 340.81
+        "1a": -6.57,
+        "6a": -10.26,
+        "1y": -0.05,
+        "3y": 118.55,
+        "5y": 335.36
       }
     },
     "TMN": {
       "code": "TMN",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. MERKEZİ ALACAĞIN DEVRİ DENGELİ KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.021068,
+      "price": 0.020977,
       "returns": {
-        "1a": 0.99,
-        "6a": -0.4,
-        "1y": 18.61,
+        "1a": 0.55,
+        "6a": -0.2,
+        "1y": 18.51,
         "3y": null,
         "5y": null
       }
@@ -4215,10 +4215,10 @@
     "TNE": {
       "code": "TNE",
       "name": "GARANTİ EMEKLİLİK VE HAYAT A.Ş. TEMİZ ENERJİ SEKTÖRÜ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.008557,
+      "price": 0.008489,
       "returns": {
-        "1a": 4.16,
-        "6a": -16.13,
+        "1a": 3.34,
+        "6a": -14.68,
         "1y": null,
         "3y": null,
         "5y": null
@@ -4227,11 +4227,11 @@
     "TSZ": {
       "code": "TSZ",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. TAŞINMAZ VE İNŞAAT SEKTÖRÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.013462,
+      "price": 0.013253,
       "returns": {
-        "1a": -2.53,
-        "6a": -12.2,
-        "1y": 3.06,
+        "1a": -4.05,
+        "6a": -13.27,
+        "1y": 1.78,
         "3y": null,
         "5y": null
       }
@@ -4239,11 +4239,11 @@
     "TVC": {
       "code": "TVC",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. TARIM VE GIDA SEKTÖRÜ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.012804,
+      "price": 0.012703,
       "returns": {
-        "1a": -0.64,
-        "6a": -8.85,
-        "1y": 11.27,
+        "1a": -1.43,
+        "6a": -9.37,
+        "1y": 10.42,
         "3y": null,
         "5y": null
       }
@@ -4251,11 +4251,11 @@
     "TVG": {
       "code": "TVG",
       "name": "ANADOLU HAYAT EMEKLİLİK A.Ş. TARIM VE GIDA FON SEPETİ  EMEKLİLİK YATIRIM FONU",
-      "price": 0.0151,
+      "price": 0.015068,
       "returns": {
-        "1a": 0.74,
-        "6a": 4.15,
-        "1y": 24.48,
+        "1a": 0.53,
+        "6a": 4.19,
+        "1y": 24.61,
         "3y": null,
         "5y": null
       }
@@ -4263,11 +4263,11 @@
     "TVH": {
       "code": "TVH",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. TEKNOLOJİ ŞİRKETLERİ HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.010657,
+      "price": 0.010381,
       "returns": {
-        "1a": -2.88,
-        "6a": -36.55,
-        "1y": -7.95,
+        "1a": -5.4,
+        "6a": -37.88,
+        "1y": -9.85,
         "3y": null,
         "5y": null
       }
@@ -4275,552 +4275,552 @@
     "TYJ": {
       "code": "TYJ",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. İKİNCİ YAŞAM DÖNGÜSÜ EMEKLİLİK YATIRIM FONU",
-      "price": 0.049226,
+      "price": 0.048765,
       "returns": {
-        "1a": -2.31,
-        "6a": -2.96,
-        "1y": 12.0,
-        "3y": 165.38,
-        "5y": 389.91
+        "1a": -3.23,
+        "6a": -3.5,
+        "1y": 10.92,
+        "3y": 162.9,
+        "5y": 385.18
       }
     },
     "VEB": {
       "code": "VEB",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.220857,
+      "price": 0.219751,
       "returns": {
-        "1a": 1.02,
-        "6a": -3.66,
-        "1y": 23.09,
-        "3y": 137.14,
-        "5y": 483.54
+        "1a": 0.52,
+        "6a": -3.6,
+        "1y": 22.8,
+        "3y": 135.95,
+        "5y": 479.82
       }
     },
     "VED": {
       "code": "VED",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS MUHAFAZAKAR KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.101009,
+      "price": 0.101147,
       "returns": {
-        "1a": 2.32,
-        "6a": 16.67,
-        "1y": 39.41,
-        "3y": 217.54,
-        "5y": 441.02
+        "1a": 2.46,
+        "6a": 16.73,
+        "1y": 39.46,
+        "3y": 217.97,
+        "5y": 441.5
       }
     },
     "VEG": {
       "code": "VEG",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BİRİNCİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.33041,
+      "price": 0.330854,
       "returns": {
-        "1a": 0.32,
-        "6a": 2.69,
-        "1y": 14.78,
-        "3y": 100.69,
-        "5y": 337.33
+        "1a": 0.45,
+        "6a": 3.91,
+        "1y": 14.66,
+        "3y": 100.96,
+        "5y": 336.78
       }
     },
     "VEH": {
       "code": "VEH",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 1.20898,
+      "price": 1.194638,
       "returns": {
-        "1a": -1.6,
-        "6a": -14.16,
-        "1y": 3.72,
-        "3y": 86.24,
-        "5y": 697.89
+        "1a": -2.76,
+        "6a": -13.7,
+        "1y": 3.07,
+        "3y": 84.03,
+        "5y": 680.2
       }
     },
     "VEI": {
       "code": "VEI",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.093641,
+      "price": 0.09297,
       "returns": {
-        "1a": -2.97,
-        "6a": -7.28,
-        "1y": 6.21,
-        "3y": 107.27,
-        "5y": 389.24
+        "1a": -3.66,
+        "6a": -7.03,
+        "1y": 5.09,
+        "3y": 105.78,
+        "5y": 380.59
       }
     },
     "VEK": {
       "code": "VEK",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.324224,
+      "price": 0.323254,
       "returns": {
-        "1a": -0.41,
-        "6a": -1.48,
-        "1y": 10.09,
-        "3y": 111.88,
-        "5y": 348.61
+        "1a": -0.71,
+        "6a": -1.55,
+        "1y": 9.3,
+        "3y": 111.25,
+        "5y": 342.55
       }
     },
     "VEL": {
       "code": "VEL",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. PARA PİYASASI EMEKLİLİK YATIRIM FONU",
-      "price": 0.442546,
+      "price": 0.442967,
       "returns": {
-        "1a": 2.5,
-        "6a": 19.76,
-        "1y": 45.34,
-        "3y": 258.57,
-        "5y": 451.82
+        "1a": 2.6,
+        "6a": 19.74,
+        "1y": 45.31,
+        "3y": 258.91,
+        "5y": 452.38
       }
     },
     "VEO": {
       "code": "VEO",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.190639,
+      "price": 0.18886,
       "returns": {
-        "1a": -0.47,
-        "6a": -14.22,
+        "1a": -1.4,
+        "6a": -14.21,
         "1y": 7.47,
-        "3y": 98.12,
-        "5y": 634.44
+        "3y": 96.28,
+        "5y": 623.74
       }
     },
     "VEP": {
       "code": "VEP",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.122627,
+      "price": 0.122634,
       "returns": {
         "1a": 2.33,
-        "6a": 15.3,
-        "1y": 38.12,
-        "3y": 236.83,
-        "5y": 556.53
+        "6a": 15.42,
+        "1y": 37.99,
+        "3y": 236.85,
+        "5y": 556.01
       }
     },
     "VER": {
       "code": "VER",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM KATKI EMEKLİLİK YATIRIM FONU",
-      "price": 0.138032,
+      "price": 0.137375,
       "returns": {
-        "1a": 0.97,
-        "6a": -1.71,
-        "1y": 23.29,
-        "3y": 113.68,
-        "5y": 354.04
+        "1a": 0.49,
+        "6a": -1.78,
+        "1y": 23.34,
+        "3y": 112.66,
+        "5y": 351.03
       }
     },
     "VES": {
       "code": "VES",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.163212,
+      "price": 0.163364,
       "returns": {
-        "1a": 2.01,
-        "6a": 13.78,
-        "1y": 34.11,
-        "3y": 205.11,
-        "5y": 484.51
+        "1a": 2.11,
+        "6a": 13.87,
+        "1y": 34.04,
+        "3y": 205.4,
+        "5y": 481.53
       }
     },
     "VET": {
       "code": "VET",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KAMU DIŞ BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.811839,
+      "price": 0.812599,
       "returns": {
-        "1a": 1.35,
-        "6a": 6.58,
-        "1y": 15.79,
-        "3y": 98.67,
-        "5y": 362.63
+        "1a": 1.44,
+        "6a": 7.01,
+        "1y": 15.64,
+        "3y": 98.85,
+        "5y": 362.48
       }
     },
     "VEU": {
       "code": "VEU",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.156211,
+      "price": 0.156186,
       "returns": {
-        "1a": 0.94,
-        "6a": 4.4,
-        "1y": 23.0,
-        "3y": 162.39,
-        "5y": 327.89
+        "1a": 0.92,
+        "6a": 4.67,
+        "1y": 22.64,
+        "3y": 162.35,
+        "5y": 327.61
       }
     },
     "VEV": {
       "code": "VEV",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.184999,
+      "price": 0.18339,
       "returns": {
-        "1a": 0.96,
-        "6a": 2.73,
-        "1y": 26.86,
-        "3y": 167.37,
-        "5y": 760.26
+        "1a": 0.08,
+        "6a": 2.18,
+        "1y": 25.81,
+        "3y": 165.05,
+        "5y": 747.11
       }
     },
     "VEY": {
       "code": "VEY",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. PARA PİYASASI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.485143,
+      "price": 0.485645,
       "returns": {
-        "1a": 2.98,
+        "1a": 3.08,
         "6a": 19.99,
         "1y": 44.56,
-        "3y": 206.68,
-        "5y": 868.48
+        "3y": 207.0,
+        "5y": 866.07
       }
     },
     "VGA": {
       "code": "VGA",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. ALTIN KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.688367,
+      "price": 0.681106,
       "returns": {
-        "1a": 1.6,
-        "6a": -5.06,
-        "1y": -2.4,
-        "3y": 212.19,
-        "5y": 666.5
+        "1a": 0.53,
+        "6a": -4.31,
+        "1y": -5.6,
+        "3y": 208.9,
+        "5y": 655.51
       }
     },
     "VGB": {
       "code": "VGB",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.167108,
+      "price": 0.16654,
       "returns": {
-        "1a": 1.05,
-        "6a": 2.64,
-        "1y": 28.09,
-        "3y": 119.38,
-        "5y": 323.45
+        "1a": 0.71,
+        "6a": 2.63,
+        "1y": 27.83,
+        "3y": 118.64,
+        "5y": 321.53
       }
     },
     "VGC": {
       "code": "VGC",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.173779,
+      "price": 0.172153,
       "returns": {
-        "1a": -0.38,
-        "6a": -14.05,
-        "1y": 4.28,
-        "3y": 99.72,
-        "5y": 648.37
+        "1a": -1.31,
+        "6a": -13.73,
+        "1y": 3.25,
+        "3y": 97.85,
+        "5y": 634.5
       }
     },
     "VGD": {
       "code": "VGD",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KIYMETLİ MADENLER KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.358202,
+      "price": 0.35351,
       "returns": {
-        "1a": 2.02,
-        "6a": -9.7,
-        "1y": -2.4,
-        "3y": 213.99,
-        "5y": 628.14
+        "1a": 0.69,
+        "6a": -8.09,
+        "1y": -5.83,
+        "3y": 209.88,
+        "5y": 616.35
       }
     },
     "VGE": {
       "code": "VGE",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. GÜMÜŞ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.344544,
+      "price": 0.33544,
       "returns": {
-        "1a": 2.17,
-        "6a": -27.81,
-        "1y": -23.84,
-        "3y": 37.42,
-        "5y": 379.8
+        "1a": -0.53,
+        "6a": -24.18,
+        "1y": -25.94,
+        "3y": 33.79,
+        "5y": 363.76
       }
     },
     "VGF": {
       "code": "VGF",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.174858,
+      "price": 0.173021,
       "returns": {
-        "1a": -0.0,
-        "6a": -9.05,
-        "1y": 13.96,
-        "3y": 101.28,
-        "5y": 792.77
+        "1a": -1.06,
+        "6a": -9.31,
+        "1y": 12.88,
+        "3y": 99.16,
+        "5y": 773.98
       }
     },
     "VGG": {
       "code": "VGG",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS DENGELİ KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.135666,
+      "price": 0.135387,
       "returns": {
-        "1a": 1.22,
-        "6a": 8.16,
-        "1y": 34.88,
-        "3y": 177.77,
-        "5y": 555.64
+        "1a": 1.01,
+        "6a": 8.17,
+        "1y": 34.64,
+        "3y": 177.2,
+        "5y": 553.54
       }
     },
     "VGH": {
       "code": "VGH",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS ATAK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.171597,
+      "price": 0.169997,
       "returns": {
-        "1a": 0.54,
-        "6a": -5.93,
-        "1y": 17.32,
-        "3y": 132.4,
-        "5y": 624.44
+        "1a": -0.4,
+        "6a": -5.96,
+        "1y": 16.36,
+        "3y": 130.23,
+        "5y": 614.9
       }
     },
     "VGK": {
       "code": "VGK",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS KATILIM STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.095581,
+      "price": 0.095439,
       "returns": {
-        "1a": 1.16,
-        "6a": 4.43,
-        "1y": 29.13,
-        "3y": 124.58,
-        "5y": 360.61
+        "1a": 1.01,
+        "6a": 4.59,
+        "1y": 29.09,
+        "3y": 124.25,
+        "5y": 359.44
       }
     },
     "VGP": {
       "code": "VGP",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. TURKCELL GRUBU ÇALIŞANLARINA YÖNELİK PERA 1 DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.13775,
+      "price": 0.135488,
       "returns": {
-        "1a": -1.47,
-        "6a": -11.42,
-        "1y": -2.13,
-        "3y": 89.23,
-        "5y": 401.93
+        "1a": -3.09,
+        "6a": -11.76,
+        "1y": -1.78,
+        "3y": 86.12,
+        "5y": 384.13
       }
     },
     "VGT": {
       "code": "VGT",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. PERA 2 DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.201376,
+      "price": 0.200344,
       "returns": {
-        "1a": 1.19,
-        "6a": 1.14,
-        "1y": 24.77,
-        "3y": 183.4,
-        "5y": 634.52
+        "1a": 0.68,
+        "6a": 1.39,
+        "1y": 23.57,
+        "3y": 181.95,
+        "5y": 628.36
       }
     },
     "VGY": {
       "code": "VGY",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. PERA 3 DEĞİŞKEN GRUP EMEKLİLİK YATIRIM FONU",
-      "price": 0.185449,
+      "price": 0.182647,
       "returns": {
-        "1a": 2.7,
-        "6a": 3.03,
-        "1y": 27.54,
-        "3y": 130.29,
-        "5y": 523.69
+        "1a": 1.15,
+        "6a": 2.02,
+        "1y": 25.48,
+        "3y": 126.81,
+        "5y": 510.33
       }
     },
     "VGZ": {
       "code": "VGZ",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. OKS STANDART EMEKLİLİK YATIRIM FONU",
-      "price": 0.099449,
+      "price": 0.099252,
       "returns": {
-        "1a": 0.4,
-        "6a": 5.48,
-        "1y": 18.29,
-        "3y": 132.91,
-        "5y": 380.27
+        "1a": 0.2,
+        "6a": 5.55,
+        "1y": 17.88,
+        "3y": 132.45,
+        "5y": 377.33
       }
     },
     "VKE": {
       "code": "VKE",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BAŞLANGIÇ KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.113692,
+      "price": 0.113803,
       "returns": {
-        "1a": 2.84,
-        "6a": 20.17,
+        "1a": 2.94,
+        "6a": 20.16,
         "1y": 48.14,
-        "3y": 250.98,
-        "5y": 465.83
+        "3y": 251.32,
+        "5y": 466.16
       }
     },
     "VKJ": {
       "code": "VKJ",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. BAŞLANGIÇ EMEKLİLİK YATIRIM FONU",
-      "price": 0.119714,
+      "price": 0.119799,
       "returns": {
-        "1a": 2.59,
-        "6a": 20.03,
-        "1y": 45.54,
-        "3y": 258.64,
-        "5y": 478.92
+        "1a": 2.66,
+        "6a": 19.98,
+        "1y": 45.47,
+        "3y": 258.89,
+        "5y": 479.02
       }
     },
     "VVA": {
       "code": "VVA",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.238876,
+      "price": 0.236073,
       "returns": {
-        "1a": 2.3,
-        "6a": -8.18,
-        "1y": 14.07,
-        "3y": 124.66,
-        "5y": 964.37
+        "1a": 1.09,
+        "6a": -7.79,
+        "1y": 13.08,
+        "3y": 122.02,
+        "5y": 942.4
       }
     },
     "VVD": {
       "code": "VVD",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS DİNAMİK DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.185473,
+      "price": 0.18423,
       "returns": {
-        "1a": 2.43,
-        "6a": -1.01,
-        "1y": 23.63,
-        "3y": 145.64,
-        "5y": 753.3
+        "1a": 1.74,
+        "6a": -0.51,
+        "1y": 23.09,
+        "3y": 143.99,
+        "5y": 742.39
       }
     },
     "VVE": {
       "code": "VVE",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.172992,
+      "price": 0.171944,
       "returns": {
-        "1a": 1.85,
-        "6a": 0.89,
-        "1y": 23.38,
-        "3y": 161.35,
-        "5y": 750.04
+        "1a": 1.23,
+        "6a": 1.35,
+        "1y": 22.67,
+        "3y": 159.77,
+        "5y": 741.09
       }
     },
     "VVM": {
       "code": "VVM",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS MUHAFAZAKAR DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.118596,
+      "price": 0.11858,
       "returns": {
-        "1a": 2.06,
-        "6a": 13.67,
-        "1y": 38.22,
-        "3y": 223.77,
-        "5y": 542.27
+        "1a": 2.05,
+        "6a": 13.8,
+        "1y": 38.01,
+        "3y": 223.72,
+        "5y": 541.77
       }
     },
     "VVU": {
       "code": "VVU",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS DİNAMİK KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.231333,
+      "price": 0.230062,
       "returns": {
-        "1a": 1.92,
-        "6a": 2.1,
-        "1y": 30.22,
-        "3y": 172.59,
-        "5y": 758.41
+        "1a": 1.36,
+        "6a": 2.64,
+        "1y": 29.94,
+        "3y": 171.09,
+        "5y": 750.32
       }
     },
     "VVZ": {
       "code": "VVZ",
       "name": "AGESA HAYAT VE EMEKLİLİK A.Ş. OKS AGRESİF KATILIM DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.303229,
+      "price": 0.300667,
       "returns": {
-        "1a": 0.87,
-        "6a": -5.56,
-        "1y": 22.51,
-        "3y": 152.06,
-        "5y": 841.59
+        "1a": 0.02,
+        "6a": -5.25,
+        "1y": 22.1,
+        "3y": 149.94,
+        "5y": 828.9
       }
     },
     "VYB": {
       "code": "VYB",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.230767,
+      "price": 0.228526,
       "returns": {
-        "1a": -0.24,
-        "6a": -14.75,
-        "1y": 9.13,
-        "3y": 67.12,
-        "5y": 511.13
+        "1a": -1.21,
+        "6a": -14.7,
+        "1y": 9.36,
+        "3y": 65.5,
+        "5y": 503.0
       }
     },
     "YZD": {
       "code": "YZD",
       "name": "ALLIANZ YAŞAM VE EMEKLİLİK A.Ş. TEKNOLOJİ SEKTÖRÜ FON SEPETİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.05848,
+      "price": 0.057196,
       "returns": {
-        "1a": 7.77,
-        "6a": -12.53,
-        "1y": 25.84,
-        "3y": 173.76,
-        "5y": 537.25
+        "1a": 5.4,
+        "6a": -12.46,
+        "1y": 22.34,
+        "3y": 167.75,
+        "5y": 519.61
       }
     },
     "ZHB": {
       "code": "ZHB",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. SÜRDÜRÜLEBİLİRLİK HİSSE SENEDİ EMEKLİLİK YATIRIM FONU",
-      "price": 0.322734,
+      "price": 0.31957,
       "returns": {
-        "1a": 1.59,
-        "6a": -6.24,
-        "1y": 15.15,
-        "3y": 103.24,
-        "5y": 708.05
+        "1a": 0.59,
+        "6a": -6.14,
+        "1y": 14.13,
+        "3y": 101.25,
+        "5y": 693.19
       }
     },
     "ZHD": {
       "code": "ZHD",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KAMU DIŞ KİRA SERTİFİKALARI KATILIM EMEKLİLİK YATIRIM FONU",
-      "price": 0.421484,
+      "price": 0.421836,
       "returns": {
-        "1a": 1.57,
-        "6a": 9.82,
-        "1y": 19.71,
-        "3y": 96.64,
-        "5y": 354.03
+        "1a": 1.65,
+        "6a": 9.92,
+        "1y": 19.58,
+        "3y": 96.81,
+        "5y": 354.99
       }
     },
     "ZHE": {
       "code": "ZHE",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. DENGELİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.171495,
+      "price": 0.169917,
       "returns": {
-        "1a": -4.11,
-        "6a": -22.86,
-        "1y": -10.44,
-        "3y": 64.52,
-        "5y": 405.1
+        "1a": -4.99,
+        "6a": -22.83,
+        "1y": -11.5,
+        "3y": 63.01,
+        "5y": 397.87
       }
     },
     "ZHF": {
       "code": "ZHF",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KATILIM TEMKİNLİ DEĞİŞKEN EMEKLİLİK YATIRIM FONU",
-      "price": 0.148866,
+      "price": 0.148719,
       "returns": {
-        "1a": 2.26,
-        "6a": 9.25,
-        "1y": 30.89,
-        "3y": 170.33,
-        "5y": 466.98
+        "1a": 2.16,
+        "6a": 9.37,
+        "1y": 30.52,
+        "3y": 170.06,
+        "5y": 465.71
       }
     },
     "ZHG": {
       "code": "ZHG",
       "name": "TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. KAMU BORÇLANMA ARAÇLARI EMEKLİLİK YATIRIM FONU",
-      "price": 0.073286,
+      "price": 0.07336,
       "returns": {
-        "1a": 0.95,
-        "6a": 11.28,
-        "1y": 24.59,
-        "3y": 109.74,
-        "5y": 239.27
+        "1a": 1.06,
+        "6a": 11.52,
+        "1y": 24.35,
+        "3y": 109.95,
+        "5y": 237.99
       }
     }
   },
   "market": {
     "usdtry": {
-      "value": 51.46329879760742,
-      "chg": 0.28
+      "value": 51.489200592041016,
+      "chg": 0.06
     },
     "eurtry": {
-      "value": 55.06359100341797,
-      "chg": 0.35
+      "value": 55.1544303894043,
+      "chg": 0.07
     },
     "gold_oz": {
-      "value": 3616.89990234375,
-      "chg": -0.52
+      "value": 3620.300048828125,
+      "chg": 0.36
     },
     "bist100": {
-      "value": 10929.58984375,
-      "chg": -1.52
+      "value": 10993.2001953125,
+      "chg": -0.94
     },
     "gram_altin": {
-      "value": 5984.46,
-      "chg": -0.52
+      "value": 5993.1,
+      "chg": 0.36
     },
     "policy_rate": {
       "value": 37.0,
