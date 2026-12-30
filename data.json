@@ -4803,24 +4803,24 @@
   },
   "market": {
     "usdtry": {
-      "value": 51.69770050048828,
+      "value": 51.69929885864258,
       "chg": 0.09
     },
     "eurtry": {
-      "value": 54.97801971435547,
-      "chg": -0.33
+      "value": 54.9169807434082,
+      "chg": -0.44
     },
     "gold_oz": {
-      "value": 3555.5,
-      "chg": -0.24
+      "value": null,
+      "chg": null
     },
     "bist100": {
-      "value": 11522.169921875,
-      "chg": 0.4
+      "value": 11516.849609375,
+      "chg": 0.36
     },
     "gram_altin": {
-      "value": 5909.66,
-      "chg": -0.24
+      "value": null,
+      "chg": null
     },
     "policy_rate": {
       "value": 37.0,
